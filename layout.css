@@ -1,0 +1,82 @@
+/* THE DESCENT — layout and animation hook structure. No new GSAP timelines are defined here. */
+html { scroll-padding-top: 0; }
+body { position: relative; isolation: isolate; }
+.site-shell { position: relative; z-index: 1; overflow: visible; }
+.site-header { position: fixed; inset: 0 0 auto; z-index: 50; height: 78px; background: rgba(6,7,10,.78); border-bottom-color: rgba(255,255,255,.1); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.header-inner { gap: 22px; }
+.main-nav { margin-left: 35px; gap: 26px; }
+.header-tools { display: flex; align-items: center; gap: 17px; margin-left: auto; }
+.hero { min-height: 100svh; isolation: auto; background: transparent; }
+.hero-inner { min-height: 100svh; }
+.hero-content { padding-top: 120px; padding-bottom: 115px; }
+.hero-art { z-index: -2; }
+.hero-art img { object-position: center 52%; }
+.hero-frame { inset: 105px max(var(--gutter),calc((100% - var(--max-width))/2)) 34px; }
+.hero-hud { inset: 130px 0 98px 49%; }
+.hero-bottom { bottom: 40px; }
+.atmosphere { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100svh; pointer-events: none; opacity: .64; }
+.atmosphere canvas { width: 100%; height: 100%; }
+.section { scroll-margin-top: 105px; }
+.specimen-card { scroll-margin-top: 105px; }
+.briefing { padding-top: 82px; padding-bottom: 82px; }
+.briefing-layout { display: grid; grid-template-columns: .95fr 1.05fr; gap: 45px; align-items: start; }
+.briefing .telemetry { margin-top: 32px; border-inline: 1px solid var(--line); border-radius: 4px; }
+.briefing .telemetry-inner { width: 100%; padding-inline: 22px; }
+.specimens { padding-top: 30px; padding-bottom: 82px; }
+.specimen-sequence { display: grid; gap: 26px; }
+.archive { padding-top: 12px; padding-bottom: 85px; }
+.field-guide { padding-top: 0; padding-bottom: 90px; }
+.anchor-alias { position: relative; top: -105px; display: block; }
+.progress-rail { position: fixed; z-index: 20; pointer-events: none; top: 50%; right: 16px; display: grid; justify-items: center; gap: 9px; transform: translateY(-50%); color: #9da6b8; font-family: var(--font-data); opacity: 0; visibility: hidden; transition: opacity .25s,visibility .25s; }
+.progress-rail[data-visible="true"] { opacity: 1; visibility: visible; }
+.progress-rail strong { color: var(--accent-danger); font-size: 17px; font-weight: 500; }
+.rail-label { font-size: 7px; letter-spacing: .12em; }
+.rail-track { position: relative; width: 1px; height: 106px; background: rgba(255,255,255,.16); }
+.rail-track i { position: absolute; top: 0; left: 0; width: 1px; height: var(--progress, 8.33%); background: var(--accent-danger); box-shadow: 0 0 9px var(--accent-glow); transition: height .3s; }
+.rail-total { font-size: 8px; }
+@media (min-width: 1150px) {
+  .hero, .hero-inner { min-height: 100svh; }
+  .hero-content { padding-top: 135px; padding-bottom: 115px; }
+  .hero-title { font-size: clamp(7rem,11.4vw,10rem); }
+  .hero-description { max-width: 470px; }
+  .briefing { padding-top: 90px; }
+}
+@media (max-width: 1050px) {
+  .main-nav { margin-left: 0; gap: 18px; }
+  .header-tools { gap: 10px; }
+  .education-badge { display: none; }
+  .progress-rail { right: 8px; }
+}
+@media (max-width: 760px) {
+  .main-nav { display: none; }
+  .header-tools { margin-left: auto; }
+  .menu-toggle { display: block; }
+  .briefing-layout { grid-template-columns: 1fr; gap: 22px; }
+  .briefing .telemetry-inner { padding-inline: 12px; }
+  .progress-rail { right: 7px; }
+}
+@media (max-width: 650px) {
+  .site-header { height: 65px; }
+  .section, .specimen-card { scroll-margin-top: 85px; }
+  .header-inner { gap: 8px; }
+  .header-tools { flex-shrink: 0; }
+  .menu-toggle { flex: 0 0 auto; margin-right: 0; }
+  .hero, .hero-inner { min-height: 100svh; }
+  .hero-content { padding-top: 125px; padding-bottom: 100px; }
+  .hero-frame { inset: 82px var(--gutter) 23px; }
+  .hero-hud { inset: 88px 0 75px; }
+  .hero-bottom { bottom: 28px; }
+  .briefing { padding-top: 56px; padding-bottom: 56px; }
+  .specimens { padding-top: 8px; padding-bottom: 56px; }
+  .specimen-sequence { gap: 18px; }
+  .archive { padding-top: 0; padding-bottom: 56px; }
+  .field-guide { padding-bottom: 60px; }
+  .progress-rail { top: auto; bottom: 12px; right: 12px; left: 12px; display: flex; justify-content: center; gap: 8px; padding: 7px 10px; transform: none; border: 1px solid var(--line-strong); border-radius: 3px; background: rgba(8,10,15,.9); backdrop-filter: blur(10px); }
+  .progress-rail strong { font-size: 12px; }
+  .rail-label, .rail-total { font-size: 7px; }
+  .rail-track { width: 70px; height: 1px; }
+  .rail-track i { width: var(--progress, 8.33%); height: 1px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress-rail, .rail-track i { transition: none; }
+}

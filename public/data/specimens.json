@@ -1,0 +1,242 @@
+[
+  {
+    "id": "001",
+    "name": "Mirror Gate",
+    "fakeDomain": "specimen-001.example.invalid",
+    "category": "Phishing Clone",
+    "risk": "harmful",
+    "summary": "A familiar-looking sign-in page copies visual trust cues while quietly collecting credentials.",
+    "redFlags": [
+      "The address is not the one you expected.",
+      "The page demands an urgent sign-in.",
+      "There is no independent way to verify the request."
+    ],
+    "image": "/assets/chamber-mirror-gate.webp",
+    "anatomy": [
+      "The page imitates a known workflow without using a real brand.",
+      "The address and certificate identity do not match the claimed service.",
+      "A form captures credentials before redirecting to a plausible-looking page."
+    ],
+    "imageAlt": "A cracked black-glass authentication mirror in a red-lit underground archive"
+  },
+  {
+    "id": "002",
+    "name": "Signal Ledger",
+    "fakeDomain": "specimen-002.example.invalid",
+    "category": "Scam Marketplace",
+    "risk": "harmful",
+    "summary": "A polished storefront manufactures scarcity and asks for irreversible payment before delivery.",
+    "redFlags": [
+      "The offer is unusually cheap or time-limited.",
+      "Payment is requested outside a protected checkout.",
+      "Reviews and seller history cannot be verified."
+    ],
+    "image": "/assets/chamber-signal-ledger.webp",
+    "anatomy": [
+      "The listing borrows credibility from generic ratings and stock imagery.",
+      "The checkout redirects to an unrelated payment request.",
+      "The seller disappears once funds are transferred."
+    ],
+    "imageAlt": "A broken wireframe cart above a corroded marketplace counter"
+  },
+  {
+    "id": "003",
+    "name": "Blackglass Relay",
+    "fakeDomain": "specimen-003.example.invalid",
+    "category": "Malware Host",
+    "risk": "harmful",
+    "summary": "A download prompt disguises an executable as an urgent update or useful document.",
+    "redFlags": [
+      "A file downloads without a clear request.",
+      "The file type does not match its description.",
+      "The page pressures you to disable protection."
+    ],
+    "image": "/assets/chamber-blackglass-relay.webp",
+    "anatomy": [
+      "The page presents a fake update or document preview.",
+      "A disguised executable is delivered through a redirect chain.",
+      "The installer asks for broad permissions unrelated to the task."
+    ],
+    "imageAlt": "A spiky black-glass polyhedron above an abandoned server pedestal"
+  },
+  {
+    "id": "004",
+    "name": "Quiet Warrant",
+    "fakeDomain": "specimen-004.example.invalid",
+    "category": "Seized Site",
+    "risk": "suspicious",
+    "summary": "An official-looking seizure notice may be a warning page, but the notice itself can also be imitated.",
+    "redFlags": [
+      "The notice uses vague authority language.",
+      "There is no independently verifiable case reference.",
+      "The page asks you to click a recovery link."
+    ],
+    "image": "/assets/chamber-quiet-warrant.webp",
+    "anatomy": [
+      "A stark notice creates a sense of authority and urgency.",
+      "The page offers a recovery or appeal link outside the notice.",
+      "Verify any legal claim through an independent official channel."
+    ],
+    "imageAlt": "A sealed archive door with heavy chains and an amber warning light"
+  },
+  {
+    "id": "005",
+    "name": "Hollow Vault",
+    "fakeDomain": "specimen-005.example.invalid",
+    "category": "Credential Harvester",
+    "risk": "harmful",
+    "summary": "A fake verification flow asks for passwords, recovery codes, or identity details it does not need.",
+    "redFlags": [
+      "The form requests a password or recovery code unexpectedly.",
+      "The page claims your account will close immediately.",
+      "The destination is unrelated to the original service."
+    ],
+    "image": "/assets/chamber-hollow-vault.webp",
+    "anatomy": [
+      "The lure references a supposed account or security incident.",
+      "A staged verification form collects sensitive values.",
+      "The flow ends with a generic success message to hide the capture."
+    ],
+    "imageAlt": "A fragmented glass key floating above a dark vault"
+  },
+  {
+    "id": "006",
+    "name": "Night Escrow",
+    "fakeDomain": "specimen-006.example.invalid",
+    "category": "Fake Escrow",
+    "risk": "harmful",
+    "summary": "A supposed neutral escrow service redirects both parties into a payment trap controlled by the scammer.",
+    "redFlags": [
+      "The escrow service was introduced by the seller.",
+      "Funds must be released before inspection.",
+      "The service cannot be verified independently."
+    ],
+    "image": "/assets/chamber-night-escrow.webp",
+    "anatomy": [
+      "The seller introduces a third party that appears independent.",
+      "The checkout asks for a direct or irreversible transfer.",
+      "The escrow identity and transaction trail cannot be confirmed."
+    ],
+    "imageAlt": "A broken circular vault door in a red-lit underground chamber"
+  },
+  {
+    "id": "007",
+    "name": "Harbor Mirror",
+    "fakeDomain": "specimen-007.example.invalid",
+    "category": "Phishing Clone",
+    "risk": "suspicious",
+    "summary": "A near-identical page is not proof of a threat on its own, but the missing context is a warning sign.",
+    "redFlags": [
+      "The page arrived from an unexpected message.",
+      "The address differs from a saved bookmark.",
+      "No independent confirmation is available."
+    ],
+    "image": "/assets/chamber-harbor-mirror.webp",
+    "anatomy": [
+      "Compare the destination with a known bookmark or official channel.",
+      "Check whether the page requests data the workflow does not need.",
+      "Pause before entering anything when the origin is unclear."
+    ],
+    "imageAlt": "A cracked mirror reflecting an amber hook in a flooded corridor"
+  },
+  {
+    "id": "008",
+    "name": "Paper Lantern",
+    "fakeDomain": "specimen-008.example.invalid",
+    "category": "Scam Marketplace",
+    "risk": "suspicious",
+    "summary": "A marketplace has several credibility gaps that should be checked before trusting a listing.",
+    "redFlags": [
+      "Seller history is short or inconsistent.",
+      "Photos appear across unrelated listings.",
+      "Support refuses to explain refund terms."
+    ],
+    "image": "/assets/chamber-paper-lantern.webp",
+    "anatomy": [
+      "Review the seller and listing history independently.",
+      "Look for repeated imagery and copied descriptions.",
+      "Confirm refund and dispute terms before any payment."
+    ],
+    "imageAlt": "A broken wireframe crate beneath a dim amber lantern"
+  },
+  {
+    "id": "009",
+    "name": "Static Beacon",
+    "fakeDomain": "specimen-009.example.invalid",
+    "category": "Malware Host",
+    "risk": "suspicious",
+    "summary": "A download mirror has unusual redirects and no trustworthy provenance for its files.",
+    "redFlags": [
+      "The download redirects through several domains.",
+      "No publisher or checksum is provided.",
+      "The page uses an unexpected file extension."
+    ],
+    "image": "/assets/chamber-static-beacon.webp",
+    "anatomy": [
+      "Follow the origin of the file, not only its filename.",
+      "Check whether the publisher provides a verifiable checksum.",
+      "Do not execute a file whose source is unclear."
+    ],
+    "imageAlt": "A spiky black-glass object in an amber-lit underground tunnel"
+  },
+  {
+    "id": "010",
+    "name": "Witness Seal",
+    "fakeDomain": "specimen-010.example.invalid",
+    "category": "Seized Site",
+    "risk": "suspicious",
+    "summary": "A seizure-style notice lacks enough evidence to distinguish a genuine notice from a clone.",
+    "redFlags": [
+      "The notice has no traceable reference number.",
+      "It asks visitors to submit personal details.",
+      "It links to an unrelated appeal or recovery service."
+    ],
+    "image": "/assets/chamber-witness-seal.webp",
+    "anatomy": [
+      "Treat the notice as unverified until independently confirmed.",
+      "Do not submit data through links embedded in the notice.",
+      "Use a known official channel to verify the claim."
+    ],
+    "imageAlt": "A sealed evidence door with hanging chains in amber fog"
+  },
+  {
+    "id": "011",
+    "name": "Clearwater Control",
+    "fakeDomain": "specimen-011.example.invalid",
+    "category": "Credential Harvester",
+    "risk": "verified-safe",
+    "summary": "A benign training control demonstrates a transparent form that never asks for real credentials.",
+    "redFlags": [
+      "No password or recovery code is requested.",
+      "The page clearly identifies itself as a training control.",
+      "No external payment or download is required."
+    ],
+    "image": "/assets/specimen-phishing.webp",
+    "anatomy": [
+      "The control is fictional and contains no real credential collection.",
+      "The interface explains its purpose before any interaction.",
+      "It demonstrates how to recognize a safer, transparent workflow."
+    ],
+    "imageAlt": "A fictional black-glass credential control in a dark terminal chamber"
+  },
+  {
+    "id": "012",
+    "name": "Open Ledger Control",
+    "fakeDomain": "specimen-012.example.invalid",
+    "category": "Fake Escrow",
+    "risk": "verified-safe",
+    "summary": "A benign control shows how a transparent escrow explanation should behave without handling funds.",
+    "redFlags": [
+      "No payment is requested by the training page.",
+      "The example labels its fictional status clearly.",
+      "No private data or wallet access is requested."
+    ],
+    "image": "/assets/specimen-marketplace.webp",
+    "anatomy": [
+      "The control explains the process without accepting funds.",
+      "It shows how to check identity and terms independently.",
+      "It is a fictional comparison point, not a real service."
+    ],
+    "imageAlt": "A fictional transparent escrow control above an unmarked crate"
+  }
+]
