@@ -24,17 +24,22 @@ const consoleErrors = [];
 const attach = (page) => { page.on('pageerror', (error) => errors.push(error.message)); page.on('console', (message) => { if (message.type() === 'error') consoleErrors.push(message.text()); }); };
 const ready = async (page, route) => { await page.waitForFunction((name) => document.body.dataset.page === name && document.querySelector('.page'), route); };
 const sceneReady = async (page) => { await page.waitForFunction(() => window.__DESCENT_SCENE__ && document.body.classList.contains('scene-ready')); await page.evaluate(() => window.__DESCENT_SCENE__.setQuality('low')); };
+const animationsReady = async (page) => { await page.waitForFunction(() => window.__DESCENT_ANIM__ && document.documentElement.classList.contains('animations-ready')); };
+const skipIntro = async (page) => { const intro = await page.evaluate(() => ({ exists: Boolean(document.querySelector('.descent-intro')), locked: window.__DESCENT_ANIM__.getState().locked })); if (intro.exists) { assert.equal(intro.locked, true); await page.keyboard.press('Escape'); await page.waitForSelector('.descent-intro', { state: 'detached' }); } };
 const go = async (page, path) => { await page.goto(new URL(path, base).href, { waitUntil: 'domcontentloaded' }); };
 
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
   attach(page);
-  await go(page, '/'); await ready(page, 'home'); await sceneReady(page);
+  await go(page, '/'); await ready(page, 'home'); await animationsReady(page); await sceneReady(page); await skipIntro(page);
   assert.equal(await page.title(), 'THE DESCENT — Know what lurks below.');
   assert.equal(await page.locator('#hero-title').textContent(), 'THEDESCENT.');
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#atmosphere')).position), 'fixed');
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.site-header')).position), 'fixed');
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().count), 12);
+  await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), true);
+  await page.locator('[data-marker-toggle]').click(); assert.equal(await page.locator('[data-marker-toggle]').getAttribute('aria-pressed'), 'true'); assert.equal(await page.evaluate(() => document.documentElement.classList.contains('anim-markers')), true);
+  await page.locator('[data-marker-toggle]').click(); await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), false);
   await page.evaluate(() => { window.__DESCENT_SCENE__.setQuality('medium'); window.__DESCENT_SCENE__.setProgress(.25); });
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().quality), 'medium');
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target), .25);
@@ -44,6 +49,12 @@ try {
   await page.locator('.main-nav a[href="/specimens"]').click(); await ready(page, 'specimens');
   assert.equal(await page.locator('.specimen-tile').count(), 12);
   assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => new Set(images.map((image) => image.getAttribute('src'))).size), 12);
+  await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
+  await page.waitForFunction(() => window.__DESCENT_ANIM__.getState().progress > .95, null, { timeout: 10000 });
+  assert.ok(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target > .9));
+  assert.equal(await page.locator('[data-progress-current]').textContent(), '012');
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+  await page.waitForFunction(() => window.__DESCENT_ANIM__.getState().progress < .1, null, { timeout: 10000 });
   await page.locator('#specimen-risk').selectOption('verified-safe');
   assert.equal(await page.locator('.specimen-tile').count(), 2);
   await page.locator('#specimen-risk').selectOption('all');
@@ -51,7 +62,13 @@ try {
   assert.equal(await page.locator('.specimen-tile').count(), 1);
   await page.locator('.specimen-tile .text-action').click();
   assert.equal(await page.locator('#specimen-dialog').evaluate((element) => element.open), true);
+  await page.waitForFunction(() => window.__DESCENT_ANIM__.getState().locked);
+  assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().states[0]), 'inspected');
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('lenis-stopped')), true);
   await page.keyboard.press('Escape');
+  await page.waitForFunction(() => !document.querySelector('#specimen-dialog').open && !window.__DESCENT_ANIM__.getState().locked);
+  assert.equal(await page.locator('.specimen-tile .text-action').evaluate((element) => element === document.activeElement), true);
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('lenis-stopped')), false);
   await page.locator('.specimen-tile h3 a').click(); await ready(page, 'specimen');
   assert.equal(await page.locator('.detail-heading h1').textContent(), 'Mirror Gate.');
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target), .5 / 12);
@@ -106,10 +123,14 @@ try {
   assert.equal(await page.locator('.safety-checklist input').first().isChecked(), true);
   await page.locator('.footer-bottom a').click(); await ready(page, 'credits');
   assert.equal(await page.locator('.credits-grid article').count(), 4);
+  await page.evaluate(() => window.__DESCENT_ANIM__.kill());
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('animations-ready')), false);
+  assert.equal(await page.locator('.anim-debug').count(), 0);
+  assert.equal(await page.locator('.gsap-marker-start').count(), 0);
   await page.evaluate(() => window.__DESCENT_SCENE__.dispose());
 
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
-  attach(mobile); await go(mobile, '/'); await ready(mobile, 'home');
+  attach(mobile); await go(mobile, '/'); await ready(mobile, 'home'); await animationsReady(mobile); await skipIntro(mobile); assert.equal(await mobile.evaluate(() => window.__DESCENT_ANIM__.getState().mobile), true); assert.equal(await mobile.locator('#cursor-ring').evaluate((element) => getComputedStyle(element).display), 'none');
   assert.equal(await mobile.evaluate(() => document.body.scrollWidth <= innerWidth), true);
   await mobile.locator('.menu-toggle').click();
   assert.equal(await mobile.locator('#mobile-nav').isVisible(), true);
@@ -122,7 +143,7 @@ try {
   await mobile.evaluate(() => window.__DESCENT_SCENE__?.dispose());
 
   const reduced = await browser.newPage({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce', deviceScaleFactor: 1 });
-  attach(reduced); await go(reduced, '/'); await ready(reduced, 'home'); await sceneReady(reduced);
+  attach(reduced); await go(reduced, '/'); await ready(reduced, 'home'); await animationsReady(reduced); await sceneReady(reduced); assert.equal(await reduced.evaluate(() => window.__DESCENT_ANIM__.getState().reduced), true); assert.equal(await reduced.locator('.descent-intro').count(), 0); assert.equal(await reduced.evaluate(() => document.documentElement.classList.contains('lenis')), false);
   assert.equal(await reduced.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches), true);
   assert.equal(await reduced.evaluate(() => getComputedStyle(document.querySelector('.page')).animationName), 'none');
   assert.equal(await reduced.evaluate(() => window.__DESCENT_SCENE__.getState().reduced), true);
@@ -130,5 +151,5 @@ try {
 
   assert.deepEqual(errors, []);
   assert.deepEqual(consoleErrors, []);
-  console.log('Browser smoke passed: routes, 12 unique specimens, archive pagination/filters, dialogs, 3D toggle, sound, mobile, and reduced motion.');
+  console.log('Browser smoke passed: routes, intro/debug, scroll sync, 12 unique specimens, archive pagination/filters, modal locks/focus, 3D toggle, sound, mobile, and reduced motion.');
 } finally { await browser.close(); }

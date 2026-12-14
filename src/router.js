@@ -23,8 +23,9 @@ function setActiveNav(name) { document.querySelectorAll('[data-nav]').forEach((l
 
 function render({scroll=true}={}) {
   if(!data)return;
-  cleanupArchive(); cleanupSpecimens();
-  const route=resolveRoute(location.pathname); current=route;
+  const route=resolveRoute(location.pathname);
+  window.dispatchEvent(new CustomEvent('descent:route-before',{detail:route}));
+  cleanupArchive(); cleanupSpecimens(); current=route;
   const main=document.querySelector('#page-content');
   let html='', title='THE DESCENT — Know what lurks below.';
   if(route.name==='home') html=homePage();
