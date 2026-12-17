@@ -56,9 +56,11 @@ scene.dispose();
 ## Data and assets
 
 - `public/data/specimens.json` is served at `/data/specimens.json`; `data/specimens.json` and root `specimens.json` are matching copies.
-- Each specimen has a unique image path. Ten new chamber images were generated for this update; the remaining two controls and page artwork use distinct existing images without reusing them for different specimens.
+- Each of the twelve specimens has a unique seeded 1600×1000 WebP, an 800×500 mobile variant and a 24px base64 LQIP. `assets/PROMPTS.md` contains the style bible, hard rules and all prompts; `assets/REVIEW.md` is the review checklist.
+- `assets/manifest.json` (also served at `/assets/manifest.json`) records prompts, negative prompts, tool/model disclosure, seeds, dates, licenses, variants, dimensions, file sizes and PBR provenance. Selected PNG masters are tracked in `assets/source/imagery/` for reproducibility.
+- `npm run assets` regenerates responsive WebP/AVIF imagery, four deterministic Sharp grade variations, LQIPs, synchronized specimen data, 1K/2K KTX2 maps and 3×3 tiling previews. `npm run assets:check` validates outputs. The live tunnel uses 1K KTX2 concrete/rusted-metal with WebP fallback; `?texture=2k` selects the 2K maps.
 - `public/archive-data.json` is the sanitized merge of both supplied attachments. It preserves source order and categorized repeats, skips cross-source repeats, and withholds explicit or potential child-exploitation references.
-- `assets/CREDITS.md` and `/assets/CREDITS.md` document imagery, Poly Haven CC0 PBR maps, and fonts.
+- `assets/CREDITS.md` and `/assets/CREDITS.md` document AI tool limitations, Poly Haven/ambientCG CC0 PBR maps, Basis/Three.js and fonts.
 
 To regenerate the archive from local copies of the attachments:
 

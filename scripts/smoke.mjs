@@ -21,7 +21,8 @@ if (process.platform === 'linux') process.env.LD_LIBRARY_PATH = ['/tmp/lib', '/t
 const browser = await playwright.launch({ executablePath: await chromium.executablePath(), args: [...chromium.args, '--enable-unsafe-swiftshader'], headless: true });
 const errors = [];
 const consoleErrors = [];
-const attach = (page) => { page.on('pageerror', (error) => errors.push(error.message)); page.on('console', (message) => { if (message.type() === 'error') consoleErrors.push(message.text()); }); };
+const assetResponses = [];
+const attach = (page) => { page.on('pageerror', (error) => errors.push(error.message)); page.on('console', (message) => { if (message.type() === 'error') consoleErrors.push(message.text()); }); page.on('response', (response) => { if (response.url().includes('/assets/tex/')) assetResponses.push({ url:response.url(), status:response.status() }); }); };
 const ready = async (page, route) => { await page.waitForFunction((name) => document.body.dataset.page === name && document.querySelector('.page'), route); };
 const sceneReady = async (page) => { await page.waitForFunction(() => window.__DESCENT_SCENE__ && document.body.classList.contains('scene-ready')); await page.evaluate(() => window.__DESCENT_SCENE__.setQuality('low')); };
 const animationsReady = async (page) => { await page.waitForFunction(() => window.__DESCENT_ANIM__ && document.documentElement.classList.contains('animations-ready')); };
@@ -34,21 +35,27 @@ try {
   await go(page, '/'); await ready(page, 'home'); await animationsReady(page); await sceneReady(page); await skipIntro(page);
   assert.equal(await page.title(), 'THE DESCENT — Know what lurks below.');
   assert.equal(await page.locator('#hero-title').textContent(), 'THEDESCENT.');
+  await page.waitForFunction(() => { const image=document.querySelector('.home-art img'); return image?.complete && image.naturalWidth>0; });
+  assert.match(await page.locator('.home-art img').getAttribute('srcset'), /1280w, .*2560w/);
+  assert.equal(await page.locator('.imagery-disclaimer').isVisible(), true);
+  await page.waitForFunction(() => performance.getEntriesByType('resource').some((entry) => entry.name.includes('/assets/tex/concrete-wet/albedo.ktx2')), null, { timeout: 10000 });
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#atmosphere')).position), 'fixed');
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.site-header')).position), 'fixed');
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().count), 12);
   await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), true);
   await page.locator('[data-marker-toggle]').click(); assert.equal(await page.locator('[data-marker-toggle]').getAttribute('aria-pressed'), 'true'); assert.equal(await page.evaluate(() => document.documentElement.classList.contains('anim-markers')), true);
   await page.locator('[data-marker-toggle]').click(); await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), false);
-  await page.evaluate(() => { window.__DESCENT_SCENE__.setQuality('medium'); window.__DESCENT_SCENE__.setProgress(.25); });
-  assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().quality), 'medium');
-  assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target), .25);
+  const qualityState=await page.evaluate(() => { window.__DESCENT_SCENE__.setQuality('medium'); window.__DESCENT_SCENE__.setProgress(.25); const state=window.__DESCENT_SCENE__.getState(); return {quality:state.quality,target:state.target}; });
+  assert.equal(qualityState.quality, 'medium');
+  assert.equal(qualityState.target, .25);
   await page.evaluate(() => { window.__DESCENT_SCENE__.setQuality('low'); window.__DESCENT_SCENE__.setProgress(0); });
   await page.locator('.hero-actions a').first().click(); await ready(page, 'briefing');
   assert.equal(await page.locator('.legend-card').count(), 3);
+  assert.match(await page.locator('.briefing-environment').getAttribute('src'), /briefing-bg\.webp$/);
   await page.locator('.main-nav a[href="/specimens"]').click(); await ready(page, 'specimens');
   assert.equal(await page.locator('.specimen-tile').count(), 12);
   assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => new Set(images.map((image) => image.getAttribute('src'))).size), 12);
+  assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => images.every((image) => image.getAttribute('srcset')?.includes('800w') && image.getAttribute('srcset')?.includes('1600w') && image.getAttribute('loading') === 'lazy' && image.style.backgroundImage.includes('data:image/webp;base64'))), true);
   await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
   await page.waitForFunction(() => window.__DESCENT_ANIM__.getState().progress > .95, null, { timeout: 10000 });
   assert.ok(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target > .9));
@@ -71,6 +78,8 @@ try {
   assert.equal(await page.evaluate(() => document.documentElement.classList.contains('lenis-stopped')), false);
   await page.locator('.specimen-tile h3 a').click(); await ready(page, 'specimen');
   assert.equal(await page.locator('.detail-heading h1').textContent(), 'Mirror Gate.');
+  assert.equal(await page.locator('.detail-visual img').getAttribute('fetchpriority'), 'high');
+  await page.waitForFunction(() => { const image=document.querySelector('.detail-visual img'); return image?.complete && image.naturalWidth>0; });
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target), .5 / 12);
   await page.locator('[data-scene-view]').click();
   assert.equal(await page.locator('body').evaluate((element) => element.classList.contains('scene-view')), true);
@@ -81,6 +90,7 @@ try {
   assert.equal(await page.locator('.detail-heading h1').textContent(), 'Signal Ledger.');
   await page.locator('.main-nav a[href="/archive"]').click(); await ready(page, 'archive');
   await page.waitForSelector('.link-card');
+  assert.match(await page.locator('.archive-banner img').getAttribute('src'), /archive-bg\.webp$/);
   assert.equal(await page.locator('.link-card').count(), 12);
   assert.equal(await page.locator('.link-card h4').first().textContent(), 'The Hidden Wiki');
   assert.equal(await page.locator('.archive-group').first().textContent(), 'General archive / SOURCE CATEGORY');
@@ -151,5 +161,6 @@ try {
 
   assert.deepEqual(errors, []);
   assert.deepEqual(consoleErrors, []);
-  console.log('Browser smoke passed: routes, intro/debug, scroll sync, 12 unique specimens, archive pagination/filters, modal locks/focus, 3D toggle, sound, mobile, and reduced motion.');
+  assert.ok(assetResponses.some((response) => response.url.includes('/assets/tex/concrete-wet/albedo.ktx2') && response.status === 200));
+  console.log('Browser smoke passed: routes, imagery/srcset/LQIP, KTX2, intro/debug, scroll sync, 12 unique specimens, archive pagination/filters, modal locks/focus, 3D toggle, sound, mobile, and reduced motion.');
 } finally { await browser.close(); }
