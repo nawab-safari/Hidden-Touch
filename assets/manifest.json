@@ -1,0 +1,3461 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "styleBible": "cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium",
+  "palette": {
+    "background": "#050507",
+    "teal": "#4b7f88",
+    "harmful": "#ff2e4d",
+    "suspicious": "#ffb020",
+    "verified-safe": "#2effc4"
+  },
+  "hardRules": "No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+  "standardNegative": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot",
+  "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+  "generator": {
+    "tool": "Arena image generation tool (generate_image)",
+    "model": "not disclosed by the tool",
+    "modelVersion": "not disclosed by the tool",
+    "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+    "nativeCandidates": 2,
+    "nativeSeed": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+    "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)"
+  },
+  "variationPolicy": "The Arena tool exposes two native candidates per prompt and does not expose its seed or model. Four additional deterministic Sharp grade variants are generated from the selected master; v1 is the published grade. The filename seed is the local reproducible grade seed.",
+  "assets": [
+    {
+      "id": "001",
+      "kind": "specimen",
+      "name": "Phishing Clone",
+      "slug": "phishing-clone",
+      "file": "/assets/img/specimens/spec-001-phishing-clone_s1234.webp",
+      "mobile": "/assets/img/specimens/spec-001-phishing-clone_s1234-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-001-phishing-clone_s1234.png",
+      "sourceSha256": "9a2246027b70a6a0ea1f2702d26cd36a5ba3405cea11e6d33af97de19c78d0f7",
+      "prompt": "a cracked black monitor in an abandoned server room, screen showing an abstract distorted rectangular layout with melting glitch bands, a rusted fishing hook hanging from a cable in front of it, red emergency light, wet concrete floor reflections, fog; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1234,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v1.webp",
+          "seed": 1234,
+          "bytes": 20780,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v2.webp",
+          "seed": 9153,
+          "bytes": 21026,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v3.webp",
+          "seed": 17072,
+          "bytes": 20844,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v4.webp",
+          "seed": 24991,
+          "bytes": 20762,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A cracked monitor with abstract glitch bands and a rusted fishing hook in a red-lit server room",
+      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAA8APwFwsE6rJyUiMAgBYCAJQBdgAwuwrSdqGhgAAP7svXKBy09aTS3W8LkV0LtZHsDX+P0iD5N/y2EgAA==",
+      "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAA8APwFwsE6rJyUiMAgBYCAJQBdgAwuwrSdqGhgAAP7svXKBy09aTS3W8LkV0LtZHsDX+P0iD5N/y2EgAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1234
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 60292,
+        "mobile": 24790,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 88
+      }
+    },
+    {
+      "id": "002",
+      "kind": "specimen",
+      "name": "Scam Marketplace",
+      "slug": "scam-marketplace",
+      "file": "/assets/img/specimens/spec-002-scam-marketplace_s2345.webp",
+      "mobile": "/assets/img/specimens/spec-002-scam-marketplace_s2345-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-002-scam-marketplace_s2345.png",
+      "sourceSha256": "9656d508ae8d02e4a1e5803258f086cd8d4ae7e8a4fdc5311ec328d4c7476cc0",
+      "prompt": "an empty shop counter in a dark flooded warehouse, a wooden crate with a cracked padlock, flickering neon-less dim red glow, monitor above showing abstract glitch grid, floating dust, rain-streaked glass; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 2345,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v1.webp",
+          "seed": 2345,
+          "bytes": 39038,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v2.webp",
+          "seed": 10264,
+          "bytes": 39400,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v3.webp",
+          "seed": 18183,
+          "bytes": 38332,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v4.webp",
+          "seed": 26102,
+          "bytes": 39112,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "An empty warehouse counter and a wooden crate beneath a red-glowing abstract monitor",
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJZQAAW+j49Jx8JFAA/uzXfL224iC8w4P9w+K0/8FY3MxaNZUrfmoMhPg3RkAA",
+      "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJZQAAW+j49Jx8JFAA/uzXfL224iC8w4P9w+K0/8FY3MxaNZUrfmoMhPg3RkAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 2345
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 132102,
+        "mobile": 46248,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 90
+      }
+    },
+    {
+      "id": "003",
+      "kind": "specimen",
+      "name": "Malware Host",
+      "slug": "malware-host",
+      "file": "/assets/img/specimens/spec-003-malware-host_s3456.webp",
+      "mobile": "/assets/img/specimens/spec-003-malware-host_s3456-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-003-malware-host_s3456.png",
+      "sourceSha256": "ca7049932c4b7578f89224833139d966716e25b4151660f4b7a748f359d4ef3b",
+      "prompt": "a server rack overgrown with dark spiky crystalline growths, red status lights, cables like roots, one monitor displaying abstract corrupted pixel noise, thick fog, rust and condensation; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 3456,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-003-malware-host_s3456_v1.webp",
+          "seed": 3456,
+          "bytes": 27074,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-003-malware-host_s3456_v2.webp",
+          "seed": 11375,
+          "bytes": 27000,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-003-malware-host_s3456_v3.webp",
+          "seed": 19294,
+          "bytes": 27056,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-003-malware-host_s3456_v4.webp",
+          "seed": 27213,
+          "bytes": 26942,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A dark server rack overgrown with crystalline spikes and a red-lit monitor of abstract noise",
+      "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APwForE6rJaQiMAgBYCAJYwCsMoACs+1IEy1gyeYAAP7s+7uus5nq3C09fXLMi7pzmhe53RcmBnVr/9CJwBhvn0t8HTc6ZwBUz4bhlPAA",
+      "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APwForE6rJaQiMAgBYCAJYwCsMoACs+1IEy1gyeYAAP7s+7uus5nq3C09fXLMi7pzmhe53RcmBnVr/9CJwBhvn0t8HTc6ZwBUz4bhlPAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 3456
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 91152,
+        "mobile": 32926,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 108
+      }
+    },
+    {
+      "id": "004",
+      "kind": "specimen",
+      "name": "Seized Site",
+      "slug": "seized-site",
+      "file": "/assets/img/specimens/spec-004-seized-site_s4567.webp",
+      "mobile": "/assets/img/specimens/spec-004-seized-site_s4567-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-004-seized-site_s4567.png",
+      "sourceSha256": "c1d07e35eadb6c60a219f0b7c3b6bf9fa3ddd8e3cac94dcac4213625da3a8385",
+      "prompt": "a black monitor wrapped in heavy steel chains and a large padlock, amber warning light, evidence-room shelves in background, dust in the beam, abstract striped hazard pattern with no readable text on screen; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 4567,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-004-seized-site_s4567_v1.webp",
+          "seed": 4567,
+          "bytes": 25050,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-004-seized-site_s4567_v2.webp",
+          "seed": 12486,
+          "bytes": 25216,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-004-seized-site_s4567_v3.webp",
+          "seed": 20405,
+          "bytes": 24418,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-004-seized-site_s4567_v4.webp",
+          "seed": 28324,
+          "bytes": 25204,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "A chained black monitor with an abstract amber hazard pattern in an evidence room",
+      "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APwFurk+rJqQiMAgBYCAJYwAAV/54cNzrBIwhjAAA/vDe81EnpvNi0Hcmx9WTbwfDbKAMe3op7Z9yRNYAAAA=",
+      "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APwFurk+rJqQiMAgBYCAJYwAAV/54cNzrBIwhjAAA/vDe81EnpvNi0Hcmx9WTbwfDbKAMe3op7Z9yRNYAAAA=",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 4567
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 80280,
+        "mobile": 29318,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 92
+      }
+    },
+    {
+      "id": "005",
+      "kind": "specimen",
+      "name": "Credential Harvester",
+      "slug": "credential-harvester",
+      "file": "/assets/img/specimens/spec-005-credential-harvester_s5678.webp",
+      "mobile": "/assets/img/specimens/spec-005-credential-harvester_s5678-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-005-credential-harvester_s5678.png",
+      "sourceSha256": "d61cb8668cb882e210bff46eeadcb90efa3220e9bdb9204547fcc2a5f222b73d",
+      "prompt": "an antique brass key dissolving into glowing red particles above a dark console, abstract keypad shapes, moody cold teal ambient light, smoke; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 5678,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v1.webp",
+          "seed": 5678,
+          "bytes": 29044,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v2.webp",
+          "seed": 13597,
+          "bytes": 29238,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v3.webp",
+          "seed": 21516,
+          "bytes": 28910,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v4.webp",
+          "seed": 29435,
+          "bytes": 29112,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A brass key dissolving into red particles above an abstract dark console",
+      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAA8APwFwrk+rJqQiMAgBYCAJZQCw7BicUF97xhYAAP7xbN/faVdYi/4Bdva8WkOsyCD41AwudEvI47VDmFHwke1gAA==",
+      "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAA8APwFwrk+rJqQiMAgBYCAJZQCw7BicUF97xhYAAP7xbN/faVdYi/4Bdva8WkOsyCD41AwudEvI47VDmFHwke1gAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 5678
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 82348,
+        "mobile": 33344,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 94
+      }
+    },
+    {
+      "id": "006",
+      "kind": "specimen",
+      "name": "Fake Escrow",
+      "slug": "fake-escrow",
+      "file": "/assets/img/specimens/spec-006-fake-escrow_s6789.webp",
+      "mobile": "/assets/img/specimens/spec-006-fake-escrow_s6789-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-006-fake-escrow_s6789.png",
+      "sourceSha256": "997c821316c6f0a790c21646bbfc39fa792ca9e78e340fdabf417db012eec4df",
+      "prompt": "a massive steel vault door slightly ajar and visibly cracked, amber light leaking through the gap, dust and sparks, concrete bunker, monitor showing abstract padlock-shaped glow without any text; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 6789,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v1.webp",
+          "seed": 6789,
+          "bytes": 19562,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v2.webp",
+          "seed": 14708,
+          "bytes": 19628,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v3.webp",
+          "seed": 22627,
+          "bytes": 19640,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v4.webp",
+          "seed": 30546,
+          "bytes": 19466,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "A cracked steel vault door and an amber padlock-shaped glow in a concrete bunker",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA8APwFssE+rJiSiMAgBYCAJYwC/OBjeI4eJdXApgAD+8WwqdnVIPPtlDxK0eu4OZTczPgUEZUeDmAxMBA8qzFcVDgAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA8APwFssE+rJiSiMAgBYCAJYwC/OBjeI4eJdXApgAD+8WwqdnVIPPtlDxK0eu4OZTczPgUEZUeDmAxMBA8qzFcVDgAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 6789
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 60988,
+        "mobile": 23610,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "007",
+      "kind": "specimen",
+      "name": "Counterfeit Storefront",
+      "slug": "counterfeit-storefront",
+      "file": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890.webp",
+      "mobile": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-007-counterfeit-storefront_s7890.png",
+      "sourceSha256": "e23885642727640f7eecfbc9acabdfe905ffe19ae1937a1fd53933b56028579e",
+      "prompt": "a row of identical blank black monitors in a dim arcade-like hall, each showing a slightly different abstract glitch, amber glow, polished wet floor, eerie symmetry; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 7890,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v1.webp",
+          "seed": 7890,
+          "bytes": 20848,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v2.webp",
+          "seed": 15809,
+          "bytes": 20966,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v3.webp",
+          "seed": 23728,
+          "bytes": 20484,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v4.webp",
+          "seed": 31647,
+          "bytes": 20842,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "Rows of identical dark monitors with abstract amber glitches reflected on a wet floor",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APwFqrU6rJiQiMAgBYCAJZwAAW7W9ey7CKO0i8wAA/vEJPiclJ3GjkOhqF7onxIuQfrZZphQFWVDB78Ddg6uDQAAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APwFqrU6rJiQiMAgBYCAJZwAAW7W9ey7CKO0i8wAA/vEJPiclJ3GjkOhqF7onxIuQfrZZphQFWVDB78Ddg6uDQAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 7890
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 69748,
+        "mobile": 25180,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "008",
+      "kind": "specimen",
+      "name": "Fake Support Page",
+      "slug": "fake-support-page",
+      "file": "/assets/img/specimens/spec-008-fake-support-page_s8901.webp",
+      "mobile": "/assets/img/specimens/spec-008-fake-support-page_s8901-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-008-fake-support-page_s8901.png",
+      "sourceSha256": "d60862125282c14f91e4a9bf3c53edc49e2aebc6d445e5f3de164815f3134fce",
+      "prompt": "an old telephone headset resting on a dark desk, monitor showing an abstract chat bubble silhouette, amber desk lamp, empty office at night, dust in the air; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 8901,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v1.webp",
+          "seed": 8901,
+          "bytes": 29310,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v2.webp",
+          "seed": 16820,
+          "bytes": 29636,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v3.webp",
+          "seed": 24739,
+          "bytes": 28704,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v4.webp",
+          "seed": 32658,
+          "bytes": 29638,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "An old telephone headset and an abstract amber chat silhouette on a dark office desk",
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAA8APwFqrk6rJiQiMAgBYCAJYgCsACHgGFCfD6mZoZAAAP7vRBYmA7+BR/TS9pXvRKc2+O12AeeWMSBDYAAA",
+      "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAA8APwFqrk6rJiQiMAgBYCAJYgCsACHgGFCfD6mZoZAAAP7vRBYmA7+BR/TS9pXvRKc2+O12AeeWMSBDYAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 8901
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 99116,
+        "mobile": 35954,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 90
+      }
+    },
+    {
+      "id": "009",
+      "kind": "specimen",
+      "name": "Typosquat Clone",
+      "slug": "typosquat-clone",
+      "file": "/assets/img/specimens/spec-009-typosquat-clone_s9012.webp",
+      "mobile": "/assets/img/specimens/spec-009-typosquat-clone_s9012-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-009-typosquat-clone_s9012.png",
+      "sourceSha256": "f72d843c0934f8c3a4a766f6e9dfdabfe95ef0811013ac0790007bf21d6236b7",
+      "prompt": "two nearly identical dark monitors side by side, one pristine, one cracked and bleeding red light, mirror-like wet floor, fog, abstract shapes only, no text; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 9012,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v1.webp",
+          "seed": 9012,
+          "bytes": 16838,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v2.webp",
+          "seed": 16931,
+          "bytes": 16862,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v3.webp",
+          "seed": 24850,
+          "bytes": 16736,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v4.webp",
+          "seed": 32769,
+          "bytes": 16770,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "Two dark monitors side by side, one cracked and glowing red, reflected in a wet floor",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoYAA8ALsGAwGAjqysrCwDASgCdAELz9qZuzDB2rnEAAP73gcp85qG5FZQ2K3qr6AW64ky/MqYH7zRsrWSNvFZaOvmPAAAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoYAA8ALsGAwGAjqysrCwDASgCdAELz9qZuzDB2rnEAAP73gcp85qG5FZQ2K3qr6AW64ky/MqYH7zRsrWSNvFZaOvmPAAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 9012
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 46826,
+        "mobile": 19756,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "010",
+      "kind": "specimen",
+      "name": "Ransom Page",
+      "slug": "ransom-page",
+      "file": "/assets/img/specimens/spec-010-ransom-page_s1012.webp",
+      "mobile": "/assets/img/specimens/spec-010-ransom-page_s1012-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-010-ransom-page_s1012.png",
+      "sourceSha256": "2feca0261484e98bd4b312e20aee82de6931d5c0b67f420bcb0ff5fe0ce1e7b6",
+      "prompt": "a lone dark monitor in a concrete room, slow red pulsing glow, a heavy chain-link cage around the desk, abstract countdown ring shape with no numbers, thick atmosphere; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1012,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v1.webp",
+          "seed": 1012,
+          "bytes": 27686,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v2.webp",
+          "seed": 8931,
+          "bytes": 28088,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v3.webp",
+          "seed": 16850,
+          "bytes": 27706,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v4.webp",
+          "seed": 24769,
+          "bytes": 27772,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A red-glowing monitor inside a chain-link cage with an abstract ring and no numbers",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA8APwFsrE6rJiQiMAgBYCAJYwC06CFr4/E8bFUH6K2EAP7wy4JnvUHHFoSVIdk1WTvFy/hcjy6GqyWoK7UwYFW8OoAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA8APwFsrE6rJiQiMAgBYCAJYwC06CFr4/E8bFUH6K2EAP7wy4JnvUHHFoSVIdk1WTvFy/hcjy6GqyWoK7UwYFW8OoAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1012
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 106378,
+        "mobile": 35444,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "011",
+      "kind": "specimen",
+      "name": "Verified Control: Official Portal",
+      "slug": "verified-control-official-portal",
+      "file": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123.webp",
+      "mobile": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-011-verified-control-official-portal_s1123.png",
+      "sourceSha256": "6c969306eb406272f168c26713b474c82e4dfba4091760dccae3642214215e6f",
+      "prompt": "a clean dark monitor on a tidy desk in a calm forensic lab, soft green glow, intact padlock icon shape as abstract light, ordered cables, clear air, minimal and reassuring but still cinematic; #2effc4 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1123,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v1.webp",
+          "seed": 1123,
+          "bytes": 12678,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v2.webp",
+          "seed": 9042,
+          "bytes": 12684,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v3.webp",
+          "seed": 16961,
+          "bytes": 12822,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v4.webp",
+          "seed": 24880,
+          "bytes": 12626,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "verified-safe",
+      "alt": "A clean dark monitor with an abstract green padlock in a calm forensic lab",
+      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APwFsrU6rJiQiMAgBYCAJYwC2yDKK3r5EAgAA/u9fmrt6f6K0O/+erh+w6HonfKe/KKr1MQJS6CAAAA==",
+      "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APwFsrU6rJiQiMAgBYCAJYwC2yDKK3r5EAgAA/u9fmrt6f6K0O/+erh+w6HonfKe/KKr1MQJS6CAAAA==",
+      "cleanup": "soften tiny keyboard glyphs so they remain unreadable",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1123
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 40302,
+        "mobile": 14850,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 88
+      }
+    },
+    {
+      "id": "012",
+      "kind": "specimen",
+      "name": "Verified Control: Secure Login",
+      "slug": "verified-control-secure-login",
+      "file": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223.webp",
+      "mobile": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-012-verified-control-secure-login_s1223.png",
+      "sourceSha256": "074e22e28bbb4be827295a4fafffecd4c87cc53e0abd3eb82116cf75c3c27686",
+      "prompt": "a sleek black glass console with a steady green light ring, clean concrete room, a single shaft of cold light, calm and orderly, abstract shield shape glowing softly, no text; #2effc4 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1223,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v1.webp",
+          "seed": 1223,
+          "bytes": 13960,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v2.webp",
+          "seed": 9142,
+          "bytes": 14022,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v3.webp",
+          "seed": 17061,
+          "bytes": 13796,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v4.webp",
+          "seed": 24980,
+          "bytes": 13958,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "verified-safe",
+      "alt": "A sleek black glass console with an abstract green shield and a steady light ring",
+      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwBACdASoYAA8APwFsrk+rJiQiMAgBYCAJQBdmUABoj87LkxGx2AaM+wAA/vKomksoXyVgcfeJaYrhIB8rTm+BYWaxA2hVXoAAAA==",
+      "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwBACdASoYAA8APwFsrk+rJiQiMAgBYCAJQBdmUABoj87LkxGx2AaM+wAA/vKomksoXyVgcfeJaYrhIB8rTm+BYWaxA2hVXoAAAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1223
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 40618,
+        "mobile": 16528,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 94
+      }
+    },
+    {
+      "id": "hero-tunnel",
+      "kind": "environment",
+      "name": "Hero tunnel",
+      "slug": "hero-tunnel",
+      "file": "/assets/img/env/hero-tunnel.webp",
+      "mobile": "/assets/img/env/hero-tunnel-mobile.webp",
+      "avif": "/assets/img/env/hero-tunnel.avif",
+      "mobileAvif": "/assets/img/env/hero-tunnel-mobile.avif",
+      "source": "assets/source/imagery/hero-tunnel_s1324.png",
+      "sourceSha256": "de2b8ff4df3c618c6e3e5886aa0afcba89e4b8cc0d735084ee6fa3c03d93d348",
+      "prompt": "endless dark underground archive tunnel, curved concrete walls, wet floor with red emergency light reflections, volumetric fog, distant glowing monolith slabs, cinematic symmetry; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1324,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/hero-tunnel_s1324_v1.webp",
+          "seed": 1324,
+          "bytes": 20958,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/hero-tunnel_s1324_v2.webp",
+          "seed": 9243,
+          "bytes": 21564,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/hero-tunnel_s1324_v3.webp",
+          "seed": 17162,
+          "bytes": 19854,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/hero-tunnel_s1324_v4.webp",
+          "seed": 25081,
+          "bytes": 21648,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "A dark underground archive tunnel with wet concrete and a distant red light",
+      "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJYwAASrVFazREGacsAP7ytK51ofMY+Bkc1koF8qVpgYkc0wBAAA==",
+      "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJYwAASrVFazREGacsAP7ytK51ofMY+Bkc1koF8qVpgYkc0wBAAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1324
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 68346,
+        "mobile": 25916,
+        "avif": 48427,
+        "mobileAvif": 18268,
+        "lqip": 82
+      }
+    },
+    {
+      "id": "briefing-bg",
+      "kind": "environment",
+      "name": "Briefing background",
+      "slug": "briefing-bg",
+      "file": "/assets/img/env/briefing-bg.webp",
+      "mobile": "/assets/img/env/briefing-bg-mobile.webp",
+      "avif": "/assets/img/env/briefing-bg.avif",
+      "mobileAvif": "/assets/img/env/briefing-bg-mobile.avif",
+      "source": "assets/source/imagery/briefing-bg_s1425.png",
+      "sourceSha256": "395c0fe6729a5d6d94a1116b79260e9e777cf4a0af8025cff5b1f431894f148a",
+      "prompt": "dark forensic lab corridor, glass walls, cold teal light, fog, empty, hyper-realistic; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1425,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/briefing-bg_s1425_v1.webp",
+          "seed": 1425,
+          "bytes": 29702,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/briefing-bg_s1425_v2.webp",
+          "seed": 9344,
+          "bytes": 30136,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/briefing-bg_s1425_v3.webp",
+          "seed": 17263,
+          "bytes": 29502,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/briefing-bg_s1425_v4.webp",
+          "seed": 25182,
+          "bytes": 29658,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "An empty glass-walled forensic corridor lit in cold teal",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJQBOgBDjt8C/KnyPQAAD+ubIs9g+tF7X0oQBnXWDx0nF37KOTJmf8xVPVCRaPzzVO1kAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJQBOgBDjt8C/KnyPQAAD+ubIs9g+tF7X0oQBnXWDx0nF37KOTJmf8xVPVCRaPzzVO1kAA",
+      "cleanup": "remove a distant silhouette-like shape by inpainting from adjacent corridor pixels; preserve the red vanishing light",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1425
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 89274,
+        "mobile": 35684,
+        "avif": 43384,
+        "mobileAvif": 18253,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "archive-bg",
+      "kind": "environment",
+      "name": "Archive background",
+      "slug": "archive-bg",
+      "file": "/assets/img/env/archive-bg.webp",
+      "mobile": "/assets/img/env/archive-bg-mobile.webp",
+      "avif": "/assets/img/env/archive-bg.avif",
+      "mobileAvif": "/assets/img/env/archive-bg-mobile.avif",
+      "source": "assets/source/imagery/archive-bg_s1526.png",
+      "sourceSha256": "7cb5744a66d4c90dfc7728ba615ab171916092f0dcf6fe64992159619fdf34b5",
+      "prompt": "rows of dark filing cabinets and monitors receding into fog, dust in light beams, cinematic; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1526,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/archive-bg_s1526_v1.webp",
+          "seed": 1526,
+          "bytes": 18986,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/archive-bg_s1526_v2.webp",
+          "seed": 9445,
+          "bytes": 18894,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/archive-bg_s1526_v3.webp",
+          "seed": 17364,
+          "bytes": 18896,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/archive-bg_s1526_v4.webp",
+          "seed": 25283,
+          "bytes": 18836,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "Rows of dark filing cabinets and monitors receding into fog",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAAoAPwForE6rJaQiMAgBYCAJYgCdABjzpPwSm/q2TAAA/u9EOEalK9aHUMD8/fiDDQwy+V01zHghV2GRpdLHOncsnkaUAAA=",
+      "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAAoAPwForE6rJaQiMAgBYCAJYgCdABjzpPwSm/q2TAAA/u9EOEalK9aHUMD8/fiDDQwy+V01zHghV2GRpdLHOncsnkaUAAA=",
+      "cleanup": "blur small monitor details to preserve abstract, unreadable screens",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1526
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 63234,
+        "mobile": 22834,
+        "avif": 41989,
+        "mobileAvif": 15486,
+        "lqip": 98
+      }
+    },
+    {
+      "id": "footer-bg",
+      "kind": "environment",
+      "name": "Footer background",
+      "slug": "footer-bg",
+      "file": "/assets/img/env/footer-bg.webp",
+      "mobile": "/assets/img/env/footer-bg-mobile.webp",
+      "avif": "/assets/img/env/footer-bg.avif",
+      "mobileAvif": "/assets/img/env/footer-bg-mobile.avif",
+      "source": "assets/source/imagery/footer-bg_s1627.png",
+      "sourceSha256": "07827e461aa98713f584bdeacc0ad6cfc81991fe85b606c53a2177120212448d",
+      "prompt": "a single faint light at the end of a long dark corridor, fog, minimal; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1627,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/footer-bg_s1627_v1.webp",
+          "seed": 1627,
+          "bytes": 16296,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/footer-bg_s1627_v2.webp",
+          "seed": 9546,
+          "bytes": 16506,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/footer-bg_s1627_v3.webp",
+          "seed": 17465,
+          "bytes": 15894,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/footer-bg_s1627_v4.webp",
+          "seed": 25384,
+          "bytes": 16584,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "A faint light at the far end of a long dark corridor",
+      "lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoYAAoAA8BgJYwAAp1abgKJcYAA/vhWcWLt5Z5TXjz3EN6MaUXV1tgAAAA=",
+      "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoYAAoAA8BgJYwAAp1abgKJcYAA/vhWcWLt5Z5TXjz3EN6MaUXV1tgAAAA=",
+      "cleanup": "remove a distant silhouette-like shape by inpainting from adjacent corridor pixels; preserve the red vanishing light",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1627
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 52670,
+        "mobile": 19676,
+        "avif": 31770,
+        "mobileAvif": 12842,
+        "lqip": 68
+      }
+    }
+  ],
+  "images": [
+    {
+      "id": "001",
+      "kind": "specimen",
+      "name": "Phishing Clone",
+      "slug": "phishing-clone",
+      "file": "/assets/img/specimens/spec-001-phishing-clone_s1234.webp",
+      "mobile": "/assets/img/specimens/spec-001-phishing-clone_s1234-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-001-phishing-clone_s1234.png",
+      "sourceSha256": "9a2246027b70a6a0ea1f2702d26cd36a5ba3405cea11e6d33af97de19c78d0f7",
+      "prompt": "a cracked black monitor in an abandoned server room, screen showing an abstract distorted rectangular layout with melting glitch bands, a rusted fishing hook hanging from a cable in front of it, red emergency light, wet concrete floor reflections, fog; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1234,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v1.webp",
+          "seed": 1234,
+          "bytes": 20780,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v2.webp",
+          "seed": 9153,
+          "bytes": 21026,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v3.webp",
+          "seed": 17072,
+          "bytes": 20844,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-001-phishing-clone_s1234_v4.webp",
+          "seed": 24991,
+          "bytes": 20762,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A cracked monitor with abstract glitch bands and a rusted fishing hook in a red-lit server room",
+      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAA8APwFwsE6rJyUiMAgBYCAJQBdgAwuwrSdqGhgAAP7svXKBy09aTS3W8LkV0LtZHsDX+P0iD5N/y2EgAA==",
+      "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAA8APwFwsE6rJyUiMAgBYCAJQBdgAwuwrSdqGhgAAP7svXKBy09aTS3W8LkV0LtZHsDX+P0iD5N/y2EgAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1234
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 60292,
+        "mobile": 24790,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 88
+      }
+    },
+    {
+      "id": "002",
+      "kind": "specimen",
+      "name": "Scam Marketplace",
+      "slug": "scam-marketplace",
+      "file": "/assets/img/specimens/spec-002-scam-marketplace_s2345.webp",
+      "mobile": "/assets/img/specimens/spec-002-scam-marketplace_s2345-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-002-scam-marketplace_s2345.png",
+      "sourceSha256": "9656d508ae8d02e4a1e5803258f086cd8d4ae7e8a4fdc5311ec328d4c7476cc0",
+      "prompt": "an empty shop counter in a dark flooded warehouse, a wooden crate with a cracked padlock, flickering neon-less dim red glow, monitor above showing abstract glitch grid, floating dust, rain-streaked glass; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 2345,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v1.webp",
+          "seed": 2345,
+          "bytes": 39038,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v2.webp",
+          "seed": 10264,
+          "bytes": 39400,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v3.webp",
+          "seed": 18183,
+          "bytes": 38332,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-002-scam-marketplace_s2345_v4.webp",
+          "seed": 26102,
+          "bytes": 39112,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "An empty warehouse counter and a wooden crate beneath a red-glowing abstract monitor",
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJZQAAW+j49Jx8JFAA/uzXfL224iC8w4P9w+K0/8FY3MxaNZUrfmoMhPg3RkAA",
+      "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJZQAAW+j49Jx8JFAA/uzXfL224iC8w4P9w+K0/8FY3MxaNZUrfmoMhPg3RkAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 2345
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 132102,
+        "mobile": 46248,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 90
+      }
+    },
+    {
+      "id": "003",
+      "kind": "specimen",
+      "name": "Malware Host",
+      "slug": "malware-host",
+      "file": "/assets/img/specimens/spec-003-malware-host_s3456.webp",
+      "mobile": "/assets/img/specimens/spec-003-malware-host_s3456-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-003-malware-host_s3456.png",
+      "sourceSha256": "ca7049932c4b7578f89224833139d966716e25b4151660f4b7a748f359d4ef3b",
+      "prompt": "a server rack overgrown with dark spiky crystalline growths, red status lights, cables like roots, one monitor displaying abstract corrupted pixel noise, thick fog, rust and condensation; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 3456,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-003-malware-host_s3456_v1.webp",
+          "seed": 3456,
+          "bytes": 27074,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-003-malware-host_s3456_v2.webp",
+          "seed": 11375,
+          "bytes": 27000,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-003-malware-host_s3456_v3.webp",
+          "seed": 19294,
+          "bytes": 27056,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-003-malware-host_s3456_v4.webp",
+          "seed": 27213,
+          "bytes": 26942,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A dark server rack overgrown with crystalline spikes and a red-lit monitor of abstract noise",
+      "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APwForE6rJaQiMAgBYCAJYwCsMoACs+1IEy1gyeYAAP7s+7uus5nq3C09fXLMi7pzmhe53RcmBnVr/9CJwBhvn0t8HTc6ZwBUz4bhlPAA",
+      "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APwForE6rJaQiMAgBYCAJYwCsMoACs+1IEy1gyeYAAP7s+7uus5nq3C09fXLMi7pzmhe53RcmBnVr/9CJwBhvn0t8HTc6ZwBUz4bhlPAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 3456
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 91152,
+        "mobile": 32926,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 108
+      }
+    },
+    {
+      "id": "004",
+      "kind": "specimen",
+      "name": "Seized Site",
+      "slug": "seized-site",
+      "file": "/assets/img/specimens/spec-004-seized-site_s4567.webp",
+      "mobile": "/assets/img/specimens/spec-004-seized-site_s4567-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-004-seized-site_s4567.png",
+      "sourceSha256": "c1d07e35eadb6c60a219f0b7c3b6bf9fa3ddd8e3cac94dcac4213625da3a8385",
+      "prompt": "a black monitor wrapped in heavy steel chains and a large padlock, amber warning light, evidence-room shelves in background, dust in the beam, abstract striped hazard pattern with no readable text on screen; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 4567,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-004-seized-site_s4567_v1.webp",
+          "seed": 4567,
+          "bytes": 25050,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-004-seized-site_s4567_v2.webp",
+          "seed": 12486,
+          "bytes": 25216,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-004-seized-site_s4567_v3.webp",
+          "seed": 20405,
+          "bytes": 24418,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-004-seized-site_s4567_v4.webp",
+          "seed": 28324,
+          "bytes": 25204,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "A chained black monitor with an abstract amber hazard pattern in an evidence room",
+      "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APwFurk+rJqQiMAgBYCAJYwAAV/54cNzrBIwhjAAA/vDe81EnpvNi0Hcmx9WTbwfDbKAMe3op7Z9yRNYAAAA=",
+      "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APwFurk+rJqQiMAgBYCAJYwAAV/54cNzrBIwhjAAA/vDe81EnpvNi0Hcmx9WTbwfDbKAMe3op7Z9yRNYAAAA=",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 4567
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 80280,
+        "mobile": 29318,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 92
+      }
+    },
+    {
+      "id": "005",
+      "kind": "specimen",
+      "name": "Credential Harvester",
+      "slug": "credential-harvester",
+      "file": "/assets/img/specimens/spec-005-credential-harvester_s5678.webp",
+      "mobile": "/assets/img/specimens/spec-005-credential-harvester_s5678-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-005-credential-harvester_s5678.png",
+      "sourceSha256": "d61cb8668cb882e210bff46eeadcb90efa3220e9bdb9204547fcc2a5f222b73d",
+      "prompt": "an antique brass key dissolving into glowing red particles above a dark console, abstract keypad shapes, moody cold teal ambient light, smoke; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 5678,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v1.webp",
+          "seed": 5678,
+          "bytes": 29044,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v2.webp",
+          "seed": 13597,
+          "bytes": 29238,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v3.webp",
+          "seed": 21516,
+          "bytes": 28910,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-005-credential-harvester_s5678_v4.webp",
+          "seed": 29435,
+          "bytes": 29112,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A brass key dissolving into red particles above an abstract dark console",
+      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAA8APwFwrk+rJqQiMAgBYCAJZQCw7BicUF97xhYAAP7xbN/faVdYi/4Bdva8WkOsyCD41AwudEvI47VDmFHwke1gAA==",
+      "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAA8APwFwrk+rJqQiMAgBYCAJZQCw7BicUF97xhYAAP7xbN/faVdYi/4Bdva8WkOsyCD41AwudEvI47VDmFHwke1gAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 5678
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 82348,
+        "mobile": 33344,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 94
+      }
+    },
+    {
+      "id": "006",
+      "kind": "specimen",
+      "name": "Fake Escrow",
+      "slug": "fake-escrow",
+      "file": "/assets/img/specimens/spec-006-fake-escrow_s6789.webp",
+      "mobile": "/assets/img/specimens/spec-006-fake-escrow_s6789-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-006-fake-escrow_s6789.png",
+      "sourceSha256": "997c821316c6f0a790c21646bbfc39fa792ca9e78e340fdabf417db012eec4df",
+      "prompt": "a massive steel vault door slightly ajar and visibly cracked, amber light leaking through the gap, dust and sparks, concrete bunker, monitor showing abstract padlock-shaped glow without any text; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 6789,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v1.webp",
+          "seed": 6789,
+          "bytes": 19562,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v2.webp",
+          "seed": 14708,
+          "bytes": 19628,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v3.webp",
+          "seed": 22627,
+          "bytes": 19640,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-006-fake-escrow_s6789_v4.webp",
+          "seed": 30546,
+          "bytes": 19466,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "A cracked steel vault door and an amber padlock-shaped glow in a concrete bunker",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA8APwFssE+rJiSiMAgBYCAJYwC/OBjeI4eJdXApgAD+8WwqdnVIPPtlDxK0eu4OZTczPgUEZUeDmAxMBA8qzFcVDgAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA8APwFssE+rJiSiMAgBYCAJYwC/OBjeI4eJdXApgAD+8WwqdnVIPPtlDxK0eu4OZTczPgUEZUeDmAxMBA8qzFcVDgAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 6789
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 60988,
+        "mobile": 23610,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "007",
+      "kind": "specimen",
+      "name": "Counterfeit Storefront",
+      "slug": "counterfeit-storefront",
+      "file": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890.webp",
+      "mobile": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-007-counterfeit-storefront_s7890.png",
+      "sourceSha256": "e23885642727640f7eecfbc9acabdfe905ffe19ae1937a1fd53933b56028579e",
+      "prompt": "a row of identical blank black monitors in a dim arcade-like hall, each showing a slightly different abstract glitch, amber glow, polished wet floor, eerie symmetry; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 7890,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v1.webp",
+          "seed": 7890,
+          "bytes": 20848,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v2.webp",
+          "seed": 15809,
+          "bytes": 20966,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v3.webp",
+          "seed": 23728,
+          "bytes": 20484,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-007-counterfeit-storefront_s7890_v4.webp",
+          "seed": 31647,
+          "bytes": 20842,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "Rows of identical dark monitors with abstract amber glitches reflected on a wet floor",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APwFqrU6rJiQiMAgBYCAJZwAAW7W9ey7CKO0i8wAA/vEJPiclJ3GjkOhqF7onxIuQfrZZphQFWVDB78Ddg6uDQAAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APwFqrU6rJiQiMAgBYCAJZwAAW7W9ey7CKO0i8wAA/vEJPiclJ3GjkOhqF7onxIuQfrZZphQFWVDB78Ddg6uDQAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 7890
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 69748,
+        "mobile": 25180,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "008",
+      "kind": "specimen",
+      "name": "Fake Support Page",
+      "slug": "fake-support-page",
+      "file": "/assets/img/specimens/spec-008-fake-support-page_s8901.webp",
+      "mobile": "/assets/img/specimens/spec-008-fake-support-page_s8901-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-008-fake-support-page_s8901.png",
+      "sourceSha256": "d60862125282c14f91e4a9bf3c53edc49e2aebc6d445e5f3de164815f3134fce",
+      "prompt": "an old telephone headset resting on a dark desk, monitor showing an abstract chat bubble silhouette, amber desk lamp, empty office at night, dust in the air; #ffb020 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 8901,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v1.webp",
+          "seed": 8901,
+          "bytes": 29310,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v2.webp",
+          "seed": 16820,
+          "bytes": 29636,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v3.webp",
+          "seed": 24739,
+          "bytes": 28704,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-008-fake-support-page_s8901_v4.webp",
+          "seed": 32658,
+          "bytes": 29638,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "suspicious",
+      "alt": "An old telephone headset and an abstract amber chat silhouette on a dark office desk",
+      "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAA8APwFqrk6rJiQiMAgBYCAJYgCsACHgGFCfD6mZoZAAAP7vRBYmA7+BR/TS9pXvRKc2+O12AeeWMSBDYAAA",
+      "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAA8APwFqrk6rJiQiMAgBYCAJYgCsACHgGFCfD6mZoZAAAP7vRBYmA7+BR/TS9pXvRKc2+O12AeeWMSBDYAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 8901
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 99116,
+        "mobile": 35954,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 90
+      }
+    },
+    {
+      "id": "009",
+      "kind": "specimen",
+      "name": "Typosquat Clone",
+      "slug": "typosquat-clone",
+      "file": "/assets/img/specimens/spec-009-typosquat-clone_s9012.webp",
+      "mobile": "/assets/img/specimens/spec-009-typosquat-clone_s9012-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-009-typosquat-clone_s9012.png",
+      "sourceSha256": "f72d843c0934f8c3a4a766f6e9dfdabfe95ef0811013ac0790007bf21d6236b7",
+      "prompt": "two nearly identical dark monitors side by side, one pristine, one cracked and bleeding red light, mirror-like wet floor, fog, abstract shapes only, no text; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 9012,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v1.webp",
+          "seed": 9012,
+          "bytes": 16838,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v2.webp",
+          "seed": 16931,
+          "bytes": 16862,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v3.webp",
+          "seed": 24850,
+          "bytes": 16736,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-009-typosquat-clone_s9012_v4.webp",
+          "seed": 32769,
+          "bytes": 16770,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "Two dark monitors side by side, one cracked and glowing red, reflected in a wet floor",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoYAA8ALsGAwGAjqysrCwDASgCdAELz9qZuzDB2rnEAAP73gcp85qG5FZQ2K3qr6AW64ky/MqYH7zRsrWSNvFZaOvmPAAAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoYAA8ALsGAwGAjqysrCwDASgCdAELz9qZuzDB2rnEAAP73gcp85qG5FZQ2K3qr6AW64ky/MqYH7zRsrWSNvFZaOvmPAAAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 9012
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 46826,
+        "mobile": 19756,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "010",
+      "kind": "specimen",
+      "name": "Ransom Page",
+      "slug": "ransom-page",
+      "file": "/assets/img/specimens/spec-010-ransom-page_s1012.webp",
+      "mobile": "/assets/img/specimens/spec-010-ransom-page_s1012-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-010-ransom-page_s1012.png",
+      "sourceSha256": "2feca0261484e98bd4b312e20aee82de6931d5c0b67f420bcb0ff5fe0ce1e7b6",
+      "prompt": "a lone dark monitor in a concrete room, slow red pulsing glow, a heavy chain-link cage around the desk, abstract countdown ring shape with no numbers, thick atmosphere; #ff2e4d risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1012,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v1.webp",
+          "seed": 1012,
+          "bytes": 27686,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v2.webp",
+          "seed": 8931,
+          "bytes": 28088,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v3.webp",
+          "seed": 16850,
+          "bytes": 27706,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-010-ransom-page_s1012_v4.webp",
+          "seed": 24769,
+          "bytes": 27772,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "harmful",
+      "alt": "A red-glowing monitor inside a chain-link cage with an abstract ring and no numbers",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA8APwFsrE6rJiQiMAgBYCAJYwC06CFr4/E8bFUH6K2EAP7wy4JnvUHHFoSVIdk1WTvFy/hcjy6GqyWoK7UwYFW8OoAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA8APwFsrE6rJiQiMAgBYCAJYwC06CFr4/E8bFUH6K2EAP7wy4JnvUHHFoSVIdk1WTvFy/hcjy6GqyWoK7UwYFW8OoAA",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1012
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 106378,
+        "mobile": 35444,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "011",
+      "kind": "specimen",
+      "name": "Verified Control: Official Portal",
+      "slug": "verified-control-official-portal",
+      "file": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123.webp",
+      "mobile": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-011-verified-control-official-portal_s1123.png",
+      "sourceSha256": "6c969306eb406272f168c26713b474c82e4dfba4091760dccae3642214215e6f",
+      "prompt": "a clean dark monitor on a tidy desk in a calm forensic lab, soft green glow, intact padlock icon shape as abstract light, ordered cables, clear air, minimal and reassuring but still cinematic; #2effc4 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1123,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v1.webp",
+          "seed": 1123,
+          "bytes": 12678,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v2.webp",
+          "seed": 9042,
+          "bytes": 12684,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v3.webp",
+          "seed": 16961,
+          "bytes": 12822,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-011-verified-control-official-portal_s1123_v4.webp",
+          "seed": 24880,
+          "bytes": 12626,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "verified-safe",
+      "alt": "A clean dark monitor with an abstract green padlock in a calm forensic lab",
+      "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APwFsrU6rJiQiMAgBYCAJYwC2yDKK3r5EAgAA/u9fmrt6f6K0O/+erh+w6HonfKe/KKr1MQJS6CAAAA==",
+      "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APwFsrU6rJiQiMAgBYCAJYwC2yDKK3r5EAgAA/u9fmrt6f6K0O/+erh+w6HonfKe/KKr1MQJS6CAAAA==",
+      "cleanup": "soften tiny keyboard glyphs so they remain unreadable",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1123
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 40302,
+        "mobile": 14850,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 88
+      }
+    },
+    {
+      "id": "012",
+      "kind": "specimen",
+      "name": "Verified Control: Secure Login",
+      "slug": "verified-control-secure-login",
+      "file": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223.webp",
+      "mobile": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223-mobile.webp",
+      "avif": null,
+      "mobileAvif": null,
+      "source": "assets/source/imagery/spec-012-verified-control-secure-login_s1223.png",
+      "sourceSha256": "074e22e28bbb4be827295a4fafffecd4c87cc53e0abd3eb82116cf75c3c27686",
+      "prompt": "a sleek black glass console with a steady green light ring, clean concrete room, a single shaft of cold light, calm and orderly, abstract shield shape glowing softly, no text; #2effc4 risk glow; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 16:10. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1223,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v1.webp",
+          "seed": 1223,
+          "bytes": 13960,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v2.webp",
+          "seed": 9142,
+          "bytes": 14022,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v3.webp",
+          "seed": 17061,
+          "bytes": 13796,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/spec-012-verified-control-secure-login_s1223_v4.webp",
+          "seed": 24980,
+          "bytes": 13958,
+          "selected": false
+        }
+      ],
+      "width": 1600,
+      "height": 1000,
+      "mobileWidth": 800,
+      "mobileHeight": 500,
+      "aspect": "16:10",
+      "risk": "verified-safe",
+      "alt": "A sleek black glass console with an abstract green shield and a steady light ring",
+      "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwBACdASoYAA8APwFsrk+rJiQiMAgBYCAJQBdmUABoj87LkxGx2AaM+wAA/vKomksoXyVgcfeJaYrhIB8rTm+BYWaxA2hVXoAAAA==",
+      "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwBACdASoYAA8APwFsrk+rJiQiMAgBYCAJQBdmUABoj87LkxGx2AaM+wAA/vKomksoXyVgcfeJaYrhIB8rTm+BYWaxA2hVXoAAAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1223
+      },
+      "webpQuality": 80,
+      "avifQuality": null,
+      "bytes": {
+        "full": 40618,
+        "mobile": 16528,
+        "avif": null,
+        "mobileAvif": null,
+        "lqip": 94
+      }
+    },
+    {
+      "id": "hero-tunnel",
+      "kind": "environment",
+      "name": "Hero tunnel",
+      "slug": "hero-tunnel",
+      "file": "/assets/img/env/hero-tunnel.webp",
+      "mobile": "/assets/img/env/hero-tunnel-mobile.webp",
+      "avif": "/assets/img/env/hero-tunnel.avif",
+      "mobileAvif": "/assets/img/env/hero-tunnel-mobile.avif",
+      "source": "assets/source/imagery/hero-tunnel_s1324.png",
+      "sourceSha256": "de2b8ff4df3c618c6e3e5886aa0afcba89e4b8cc0d735084ee6fa3c03d93d348",
+      "prompt": "endless dark underground archive tunnel, curved concrete walls, wet floor with red emergency light reflections, volumetric fog, distant glowing monolith slabs, cinematic symmetry; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1324,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/hero-tunnel_s1324_v1.webp",
+          "seed": 1324,
+          "bytes": 20958,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/hero-tunnel_s1324_v2.webp",
+          "seed": 9243,
+          "bytes": 21564,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/hero-tunnel_s1324_v3.webp",
+          "seed": 17162,
+          "bytes": 19854,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/hero-tunnel_s1324_v4.webp",
+          "seed": 25081,
+          "bytes": 21648,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "A dark underground archive tunnel with wet concrete and a distant red light",
+      "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJYwAASrVFazREGacsAP7ytK51ofMY+Bkc1koF8qVpgYkc0wBAAA==",
+      "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJYwAASrVFazREGacsAP7ytK51ofMY+Bkc1koF8qVpgYkc0wBAAA==",
+      "cleanup": null,
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1324
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 68346,
+        "mobile": 25916,
+        "avif": 48427,
+        "mobileAvif": 18268,
+        "lqip": 82
+      }
+    },
+    {
+      "id": "briefing-bg",
+      "kind": "environment",
+      "name": "Briefing background",
+      "slug": "briefing-bg",
+      "file": "/assets/img/env/briefing-bg.webp",
+      "mobile": "/assets/img/env/briefing-bg-mobile.webp",
+      "avif": "/assets/img/env/briefing-bg.avif",
+      "mobileAvif": "/assets/img/env/briefing-bg-mobile.avif",
+      "source": "assets/source/imagery/briefing-bg_s1425.png",
+      "sourceSha256": "395c0fe6729a5d6d94a1116b79260e9e777cf4a0af8025cff5b1f431894f148a",
+      "prompt": "dark forensic lab corridor, glass walls, cold teal light, fog, empty, hyper-realistic; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1425,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/briefing-bg_s1425_v1.webp",
+          "seed": 1425,
+          "bytes": 29702,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/briefing-bg_s1425_v2.webp",
+          "seed": 9344,
+          "bytes": 30136,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/briefing-bg_s1425_v3.webp",
+          "seed": 17263,
+          "bytes": 29502,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/briefing-bg_s1425_v4.webp",
+          "seed": 25182,
+          "bytes": 29658,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "An empty glass-walled forensic corridor lit in cold teal",
+      "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJQBOgBDjt8C/KnyPQAAD+ubIs9g+tF7X0oQBnXWDx0nF37KOTJmf8xVPVCRaPzzVO1kAA",
+      "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAAoAPwFurU6rJqQiMAgBYCAJQBOgBDjt8C/KnyPQAAD+ubIs9g+tF7X0oQBnXWDx0nF37KOTJmf8xVPVCRaPzzVO1kAA",
+      "cleanup": "remove a distant silhouette-like shape by inpainting from adjacent corridor pixels; preserve the red vanishing light",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1425
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 89274,
+        "mobile": 35684,
+        "avif": 43384,
+        "mobileAvif": 18253,
+        "lqip": 96
+      }
+    },
+    {
+      "id": "archive-bg",
+      "kind": "environment",
+      "name": "Archive background",
+      "slug": "archive-bg",
+      "file": "/assets/img/env/archive-bg.webp",
+      "mobile": "/assets/img/env/archive-bg-mobile.webp",
+      "avif": "/assets/img/env/archive-bg.avif",
+      "mobileAvif": "/assets/img/env/archive-bg-mobile.avif",
+      "source": "assets/source/imagery/archive-bg_s1526.png",
+      "sourceSha256": "7cb5744a66d4c90dfc7728ba615ab171916092f0dcf6fe64992159619fdf34b5",
+      "prompt": "rows of dark filing cabinets and monitors receding into fog, dust in light beams, cinematic; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1526,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 1,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/archive-bg_s1526_v1.webp",
+          "seed": 1526,
+          "bytes": 18986,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/archive-bg_s1526_v2.webp",
+          "seed": 9445,
+          "bytes": 18894,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/archive-bg_s1526_v3.webp",
+          "seed": 17364,
+          "bytes": 18896,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/archive-bg_s1526_v4.webp",
+          "seed": 25283,
+          "bytes": 18836,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "Rows of dark filing cabinets and monitors receding into fog",
+      "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAAoAPwForE6rJaQiMAgBYCAJYgCdABjzpPwSm/q2TAAA/u9EOEalK9aHUMD8/fiDDQwy+V01zHghV2GRpdLHOncsnkaUAAA=",
+      "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYAAoAPwForE6rJaQiMAgBYCAJYgCdABjzpPwSm/q2TAAA/u9EOEalK9aHUMD8/fiDDQwy+V01zHghV2GRpdLHOncsnkaUAAA=",
+      "cleanup": "blur small monitor details to preserve abstract, unreadable screens",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1526
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 63234,
+        "mobile": 22834,
+        "avif": 41989,
+        "mobileAvif": 15486,
+        "lqip": 98
+      }
+    },
+    {
+      "id": "footer-bg",
+      "kind": "environment",
+      "name": "Footer background",
+      "slug": "footer-bg",
+      "file": "/assets/img/env/footer-bg.webp",
+      "mobile": "/assets/img/env/footer-bg-mobile.webp",
+      "avif": "/assets/img/env/footer-bg.avif",
+      "mobileAvif": "/assets/img/env/footer-bg-mobile.avif",
+      "source": "assets/source/imagery/footer-bg_s1627.png",
+      "sourceSha256": "07827e461aa98713f584bdeacc0ad6cfc81991fe85b606c53a2177120212448d",
+      "prompt": "a single faint light at the end of a long dark corridor, fog, minimal; single red emergency accent; cold teal key; centered subject with generous negative space and dark edges; cinematic dark-fantasy-meets-forensic-lab, photoreal, 35mm anamorphic lens, shallow depth of field, volumetric fog, wet surfaces, cold teal key light, single risk-color emergency accent, heavy shadows, subtle film grain, 8k detail, moody, ultra premium; 21:9. No real brands, logos, trademarks, or real website screenshots. No readable text, URLs or UI copy. No people, faces, hands, or recognizable individuals. No gore, weapons, drugs, or illegal-product imagery. No real malware code, real credentials or real site layouts. Menace comes from atmosphere, decay and glitch, never graphic content. All imagery is fictional training material.",
+      "negativePrompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "negative_prompt": "text, letters, words, numbers, logo, brand, watermark, signature, people, face, hands, gore, blood, weapons, drugs, nudity, cartoon, anime, illustration, low resolution, blurry, oversaturated, bright daylight, lens flare overload, stock photo look, real website screenshot, real malware code, real credentials, real site layouts, readable UI, real website layout",
+      "tool": "Arena image generation tool (generate_image)",
+      "model": "not disclosed by the tool",
+      "modelVersion": "not disclosed by the tool",
+      "seed": 1627,
+      "seedType": "not exposed or enforced by the tool; seed below is the reproducible local grading identifier and requested filename seed",
+      "date": "2026-12-13",
+      "license": "AI-generated; generator terms not disclosed (see assets/CREDITS.md)",
+      "terms": "Generator-specific model/version and license terms were not exposed by the tool; verify applicable Arena terms before commercial redistribution. No exclusivity is asserted.",
+      "nativeCandidates": 2,
+      "selectedNativeOption": 2,
+      "selectedVariation": "v1",
+      "variationPolicy": "Two native tool candidates; four deterministic Sharp grade variations from the selected master. No additional native generations were available from the tool.",
+      "variations": [
+        {
+          "id": "v1",
+          "name": "standard / selected",
+          "file": "assets/variations/footer-bg_s1627_v1.webp",
+          "seed": 1627,
+          "bytes": 16296,
+          "selected": true
+        },
+        {
+          "id": "v2",
+          "name": "lighter / restrained",
+          "file": "assets/variations/footer-bg_s1627_v2.webp",
+          "seed": 9546,
+          "bytes": 16506,
+          "selected": false
+        },
+        {
+          "id": "v3",
+          "name": "deep / high contrast",
+          "file": "assets/variations/footer-bg_s1627_v3.webp",
+          "seed": 17465,
+          "bytes": 15894,
+          "selected": false
+        },
+        {
+          "id": "v4",
+          "name": "soft / low grain",
+          "file": "assets/variations/footer-bg_s1627_v4.webp",
+          "seed": 25384,
+          "bytes": 16584,
+          "selected": false
+        }
+      ],
+      "width": 2560,
+      "height": 1080,
+      "mobileWidth": 1280,
+      "mobileHeight": 540,
+      "aspect": "21:9",
+      "risk": null,
+      "alt": "A faint light at the far end of a long dark corridor",
+      "lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoYAAoAA8BgJYwAAp1abgKJcYAA/vhWcWLt5Z5TXjz3EN6MaUXV1tgAAAA=",
+      "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoYAAoAA8BgJYwAAp1abgKJcYAA/vhWcWLt5Z5TXjz3EN6MaUXV1tgAAAA=",
+      "cleanup": "remove a distant silhouette-like shape by inpainting from adjacent corridor pixels; preserve the red vanishing light",
+      "grade": {
+        "saturation": 0.9,
+        "blackCrush": 0.035,
+        "tealShadows": 0.12,
+        "vignette": 0.15,
+        "grain": 1.8,
+        "seed": 1627
+      },
+      "webpQuality": 80,
+      "avifQuality": 52,
+      "bytes": {
+        "full": 52670,
+        "mobile": 19676,
+        "avif": 31770,
+        "mobileAvif": 12842,
+        "lqip": 68
+      }
+    }
+  ],
+  "textures": [
+    {
+      "slug": "concrete-wet",
+      "name": "Wet concrete",
+      "source": "Poly Haven / CC0",
+      "asset": "concrete_floor_worn_001",
+      "author": "Dimitrios Savva and Rico Cilliers",
+      "sourceUrl": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-concrete/tree/main/concrete_floor_worn_001",
+      "license": "CC0 1.0",
+      "date": "2026-12-13",
+      "seed": null,
+      "format": "KTX2 / Basis Universal ETC1S",
+      "tool": "Khronos toktx 4.4.0 (ktx2tools 1.1.0)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "linear / OpenGL",
+        "roughness": "linear",
+        "ao": "linear"
+      },
+      "files": {
+        "1k": {
+          "albedo": "/assets/tex/concrete-wet/albedo.ktx2",
+          "normal": "/assets/tex/concrete-wet/normal.ktx2",
+          "roughness": "/assets/tex/concrete-wet/roughness.ktx2",
+          "ao": "/assets/tex/concrete-wet/ao.ktx2"
+        },
+        "2k": {
+          "albedo": "/assets/tex/concrete-wet/2k/albedo.ktx2",
+          "normal": "/assets/tex/concrete-wet/2k/normal.ktx2",
+          "roughness": "/assets/tex/concrete-wet/2k/roughness.ktx2",
+          "ao": "/assets/tex/concrete-wet/2k/ao.ktx2"
+        }
+      },
+      "bytes": {
+        "1k": {
+          "albedo": 153525,
+          "normal": 136417,
+          "roughness": 164193,
+          "ao": 156332
+        },
+        "2k": {
+          "albedo": 594812,
+          "normal": 691252,
+          "roughness": 624410,
+          "ao": 614406
+        }
+      },
+      "sourceSha256": {
+        "1k": {
+          "albedo": "6e40c0fc908f4d66431836f5abe203f3a4eb064e88824378a91a46a26e2f464c",
+          "normal": "523bd94a1be5dd2f11c2ae2b7d7c77445cf5bd9e41604db515a7c8364dcba067",
+          "roughness": "069efe4ca018e0ef61fd8cc9964395ba8272284ae239da68d7f87988e2e9f488",
+          "ao": "6e8d38ec3df66c496d08ec62fa721e70c1274528cddc3bfecdcf6f1266a2bde5"
+        },
+        "2k": {
+          "albedo": "e29b45cdcd6d02fae3c087c456196ffa750779a9b62e7071aa3831dc322a0cc4",
+          "normal": "3b782137e34d63fd59b2e92b4e27b2ee4d082caf9dd23f00dc7ab4da5513daef",
+          "roughness": "b904992f0d75da2c41edf832bbb838622cca076f48f7913065a152c3b640690e",
+          "ao": "94ac734a35df1d1ca15bbb4970f4bf56f9f827930b5532d8a5b971de63ec58b5"
+        }
+      },
+      "sourceUrls": {
+        "1k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/1k/concrete_floor_worn_001_diff_1k.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/1k/concrete_floor_worn_001_nor_gl_1k.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/1k/concrete_floor_worn_001_rough_1k.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/1k/concrete_floor_worn_001_ao_1k.jpg"
+        },
+        "2k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/2k/concrete_floor_worn_001_diff_2k.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/2k/concrete_floor_worn_001_nor_gl_2k.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/2k/concrete_floor_worn_001_rough_2k.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-concrete/contents/concrete_floor_worn_001/2k/concrete_floor_worn_001_ao_2k.jpg"
+        }
+      },
+      "tiling": {
+        "1k": "assets/tiling/concrete-wet-1k.webp",
+        "2k": "assets/tiling/concrete-wet-2k.webp"
+      },
+      "seams": {
+        "1k": {
+          "albedo": {
+            "horizontal": 2.11,
+            "vertical": 1.68
+          },
+          "normal": {
+            "horizontal": 1.38,
+            "vertical": 1.24
+          },
+          "roughness": {
+            "horizontal": 3,
+            "vertical": 2.59
+          },
+          "ao": {
+            "horizontal": 2.39,
+            "vertical": 2.09
+          }
+        },
+        "2k": {
+          "albedo": {
+            "horizontal": 2.12,
+            "vertical": 1.68
+          },
+          "normal": {
+            "horizontal": 1.56,
+            "vertical": 1.34
+          },
+          "roughness": {
+            "horizontal": 3,
+            "vertical": 2.52
+          },
+          "ao": {
+            "horizontal": 2.4,
+            "vertical": 2.06
+          }
+        }
+      },
+      "adaptations": [
+        "Roughness multiplied by 0.72 (minimum 18/255) for a wet concrete appearance; albedo and normal are unmodified."
+      ]
+    },
+    {
+      "slug": "rusted-metal",
+      "name": "Rusted metal",
+      "source": "Poly Haven / CC0",
+      "asset": "rusty_metal_02",
+      "author": "Rob Tuytel",
+      "sourceUrl": "https://polyhaven.com/a/rusty_metal_02",
+      "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-metal/tree/main/rusty_metal_02",
+      "license": "CC0 1.0",
+      "date": "2026-12-13",
+      "seed": null,
+      "format": "KTX2 / Basis Universal ETC1S",
+      "tool": "Khronos toktx 4.4.0 (ktx2tools 1.1.0)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "linear / OpenGL",
+        "roughness": "linear",
+        "ao": "linear"
+      },
+      "files": {
+        "1k": {
+          "albedo": "/assets/tex/rusted-metal/albedo.ktx2",
+          "normal": "/assets/tex/rusted-metal/normal.ktx2",
+          "roughness": "/assets/tex/rusted-metal/roughness.ktx2",
+          "ao": "/assets/tex/rusted-metal/ao.ktx2"
+        },
+        "2k": {
+          "albedo": "/assets/tex/rusted-metal/2k/albedo.ktx2",
+          "normal": "/assets/tex/rusted-metal/2k/normal.ktx2",
+          "roughness": "/assets/tex/rusted-metal/2k/roughness.ktx2",
+          "ao": "/assets/tex/rusted-metal/2k/ao.ktx2"
+        }
+      },
+      "bytes": {
+        "1k": {
+          "albedo": 219253,
+          "normal": 165225,
+          "roughness": 108756,
+          "ao": 189215
+        },
+        "2k": {
+          "albedo": 794719,
+          "normal": 588582,
+          "roughness": 371636,
+          "ao": 729504
+        }
+      },
+      "sourceSha256": {
+        "1k": {
+          "albedo": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9",
+          "normal": "995197a62cac6fbb000e6e6591a3330a3b77ef069c4ac58f505b586b9bdbd97b",
+          "roughness": "178deb5896232f0498555676e55a3be1d6d197e2211d8d17cb8386a868bfd54a",
+          "ao": "706691cbf624dd4591f1b66435efea48023f9bb04dd685110219cb4fe864d0f0"
+        },
+        "2k": {
+          "albedo": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+          "normal": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+          "roughness": "1d0748dfe7754d8b18c1dea5a2dff2da30848787d35abeb916c34b804decca3a",
+          "ao": "84d6f92cfadd4880dc65f32ab8d00c4b614397f4a04c0a4f9a5a5b2971fa8879"
+        }
+      },
+      "sourceUrls": {
+        "1k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/1k/rusty_metal_02_diff_1k.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/1k/rusty_metal_02_nor_gl_1k.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/1k/rusty_metal_02_rough_1k.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/1k/rusty_metal_02_ao_1k.jpg"
+        },
+        "2k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/2k/rusty_metal_02_diff_2k.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/2k/rusty_metal_02_nor_gl_2k.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/2k/rusty_metal_02_rough_2k.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/polyhaven-textures-metal/contents/rusty_metal_02/2k/rusty_metal_02_ao_2k.jpg"
+        }
+      },
+      "tiling": {
+        "1k": "assets/tiling/rusted-metal-1k.webp",
+        "2k": "assets/tiling/rusted-metal-2k.webp"
+      },
+      "seams": {
+        "1k": {
+          "albedo": {
+            "horizontal": 0,
+            "vertical": 0.01
+          },
+          "normal": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "roughness": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "ao": {
+            "horizontal": 0,
+            "vertical": 0
+          }
+        },
+        "2k": {
+          "albedo": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "normal": {
+            "horizontal": 0,
+            "vertical": 0.01
+          },
+          "roughness": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "ao": {
+            "horizontal": 0.01,
+            "vertical": 0
+          }
+        }
+      },
+      "adaptations": [
+        "Opposite-edge periodic blending in a 10% feather per side on all maps; OpenGL normal vectors are renormalized after blending."
+      ]
+    },
+    {
+      "slug": "black-glass",
+      "name": "Black glass",
+      "source": "Original procedural material",
+      "asset": "black-glass",
+      "author": "THE DESCENT project",
+      "sourceUrl": null,
+      "mirror": null,
+      "license": "CC0 1.0 (original procedural work)",
+      "date": "2026-12-13",
+      "seed": 1728,
+      "format": "KTX2 / Basis Universal ETC1S",
+      "tool": "Khronos toktx 4.4.0 (ktx2tools 1.1.0)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "linear / OpenGL",
+        "roughness": "linear",
+        "ao": "linear"
+      },
+      "files": {
+        "1k": {
+          "albedo": "/assets/tex/black-glass/albedo.ktx2",
+          "normal": "/assets/tex/black-glass/normal.ktx2",
+          "roughness": "/assets/tex/black-glass/roughness.ktx2",
+          "ao": "/assets/tex/black-glass/ao.ktx2"
+        },
+        "2k": {
+          "albedo": "/assets/tex/black-glass/2k/albedo.ktx2",
+          "normal": "/assets/tex/black-glass/2k/normal.ktx2",
+          "roughness": "/assets/tex/black-glass/2k/roughness.ktx2",
+          "ao": "/assets/tex/black-glass/2k/ao.ktx2"
+        }
+      },
+      "bytes": {
+        "1k": {
+          "albedo": 12437,
+          "normal": 129171,
+          "roughness": 29907,
+          "ao": 6251
+        },
+        "2k": {
+          "albedo": 29600,
+          "normal": 363964,
+          "roughness": 75023,
+          "ao": 13723
+        }
+      },
+      "sourceSha256": {
+        "1k": {
+          "albedo": null,
+          "normal": null,
+          "roughness": null,
+          "ao": null
+        },
+        "2k": {
+          "albedo": null,
+          "normal": null,
+          "roughness": null,
+          "ao": null
+        }
+      },
+      "sourceUrls": {
+        "1k": {
+          "albedo": null,
+          "normal": null,
+          "roughness": null,
+          "ao": null
+        },
+        "2k": {
+          "albedo": null,
+          "normal": null,
+          "roughness": null,
+          "ao": null
+        }
+      },
+      "tiling": {
+        "1k": "assets/tiling/black-glass-1k.webp",
+        "2k": "assets/tiling/black-glass-2k.webp"
+      },
+      "seams": {
+        "1k": {
+          "albedo": {
+            "horizontal": 0.02,
+            "vertical": 0
+          },
+          "normal": {
+            "horizontal": 2.3,
+            "vertical": 1.74
+          },
+          "roughness": {
+            "horizontal": 0.35,
+            "vertical": 0.25
+          },
+          "ao": {
+            "horizontal": 0.01,
+            "vertical": 0
+          }
+        },
+        "2k": {
+          "albedo": {
+            "horizontal": 0.02,
+            "vertical": 0.02
+          },
+          "normal": {
+            "horizontal": 2.3,
+            "vertical": 1.72
+          },
+          "roughness": {
+            "horizontal": 0.32,
+            "vertical": 0.24
+          },
+          "ao": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          }
+        }
+      },
+      "adaptations": [
+        "Original periodic procedural black glass; normal derived analytically from a seamless height field (OpenGL green up)."
+      ]
+    },
+    {
+      "slug": "cracked-asphalt",
+      "name": "Cracked asphalt",
+      "source": "ambientCG / CC0",
+      "asset": "Asphalt022",
+      "author": "ambientCG",
+      "sourceUrl": "https://ambientcg.com/view?id=Asphalt022",
+      "mirror": "https://github.com/zuujis-cc0/ambientcg-materials-asphalt/tree/main/Asphalt022",
+      "license": "CC0 1.0",
+      "date": "2026-12-13",
+      "seed": null,
+      "format": "KTX2 / Basis Universal ETC1S",
+      "tool": "Khronos toktx 4.4.0 (ktx2tools 1.1.0)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "linear / OpenGL",
+        "roughness": "linear",
+        "ao": "linear"
+      },
+      "files": {
+        "1k": {
+          "albedo": "/assets/tex/cracked-asphalt/albedo.ktx2",
+          "normal": "/assets/tex/cracked-asphalt/normal.ktx2",
+          "roughness": "/assets/tex/cracked-asphalt/roughness.ktx2",
+          "ao": "/assets/tex/cracked-asphalt/ao.ktx2"
+        },
+        "2k": {
+          "albedo": "/assets/tex/cracked-asphalt/2k/albedo.ktx2",
+          "normal": "/assets/tex/cracked-asphalt/2k/normal.ktx2",
+          "roughness": "/assets/tex/cracked-asphalt/2k/roughness.ktx2",
+          "ao": "/assets/tex/cracked-asphalt/2k/ao.ktx2"
+        }
+      },
+      "bytes": {
+        "1k": {
+          "albedo": 190652,
+          "normal": 207914,
+          "roughness": 185995,
+          "ao": 201424
+        },
+        "2k": {
+          "albedo": 752314,
+          "normal": 839607,
+          "roughness": 708222,
+          "ao": 765306
+        }
+      },
+      "sourceSha256": {
+        "1k": {
+          "albedo": "22c11556cad254d3cd2cd9db4ef1fc886abd864919842c830c9ccc4e788f55a1",
+          "normal": "5f68a6af62b5b99297a7286a31357b70864a4723c717e93407bdfcc95c63ba3f",
+          "roughness": "ead47de25d971fbbde0f702c9d3939f531ef30c2679cb907b319ad91436a2989",
+          "ao": "8bf66fecb747a52e0a938016d3d4609e75efb9b6dd14c265e6bd00bf334db1ee"
+        },
+        "2k": {
+          "albedo": "7d90a8d0d8a84286cf24ec860b722351fd81e74397a60df7c8d18e7ef745e047",
+          "normal": "a6c61c9d6f714083e144af99b5485dac8be18fc5d7b92cd5b2797b6ee1709d7f",
+          "roughness": "d867ccd9ab18c0c284f9a5f1353578edc5e09c02fa813b908a001c137ffad92c",
+          "ao": "74c25d7c3d215b51fc0a9714b72c1a8e03c50a1d10876ff31d8ab479e9204aba"
+        }
+      },
+      "sourceUrls": {
+        "1k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/1K-JPG/Asphalt022_1K-JPG_Color.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/1K-JPG/Asphalt022_1K-JPG_NormalGL.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/1K-JPG/Asphalt022_1K-JPG_Roughness.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/1K-JPG/Asphalt022_1K-JPG_AmbientOcclusion.jpg"
+        },
+        "2k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/2K-JPG/Asphalt022_2K-JPG_Color.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/2K-JPG/Asphalt022_2K-JPG_NormalGL.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/2K-JPG/Asphalt022_2K-JPG_Roughness.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-asphalt/contents/Asphalt022/2K-JPG/Asphalt022_2K-JPG_AmbientOcclusion.jpg"
+        }
+      },
+      "tiling": {
+        "1k": "assets/tiling/cracked-asphalt-1k.webp",
+        "2k": "assets/tiling/cracked-asphalt-2k.webp"
+      },
+      "seams": {
+        "1k": {
+          "albedo": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "normal": {
+            "horizontal": 0,
+            "vertical": 0.01
+          },
+          "roughness": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          },
+          "ao": {
+            "horizontal": 0,
+            "vertical": 0.01
+          }
+        },
+        "2k": {
+          "albedo": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          },
+          "normal": {
+            "horizontal": 0,
+            "vertical": 0.01
+          },
+          "roughness": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "ao": {
+            "horizontal": 0,
+            "vertical": 0
+          }
+        }
+      },
+      "adaptations": [
+        "Opposite-edge periodic blending in a 8% feather per side on all maps; OpenGL normal vectors are renormalized after blending."
+      ]
+    },
+    {
+      "slug": "corroded-steel-panel",
+      "name": "Corroded steel panel",
+      "source": "ambientCG / CC0",
+      "asset": "MetalPlates011",
+      "author": "ambientCG",
+      "sourceUrl": "https://ambientcg.com/view?id=MetalPlates011",
+      "mirror": "https://github.com/zuujis-cc0/ambientcg-materials-metal-plates/tree/main/MetalPlates011",
+      "license": "CC0 1.0",
+      "date": "2026-12-13",
+      "seed": null,
+      "format": "KTX2 / Basis Universal ETC1S",
+      "tool": "Khronos toktx 4.4.0 (ktx2tools 1.1.0)",
+      "colorSpace": {
+        "albedo": "sRGB",
+        "normal": "linear / OpenGL",
+        "roughness": "linear",
+        "ao": "linear"
+      },
+      "files": {
+        "1k": {
+          "albedo": "/assets/tex/corroded-steel-panel/albedo.ktx2",
+          "normal": "/assets/tex/corroded-steel-panel/normal.ktx2",
+          "roughness": "/assets/tex/corroded-steel-panel/roughness.ktx2",
+          "ao": "/assets/tex/corroded-steel-panel/ao.ktx2"
+        },
+        "2k": {
+          "albedo": "/assets/tex/corroded-steel-panel/2k/albedo.ktx2",
+          "normal": "/assets/tex/corroded-steel-panel/2k/normal.ktx2",
+          "roughness": "/assets/tex/corroded-steel-panel/2k/roughness.ktx2",
+          "ao": "/assets/tex/corroded-steel-panel/2k/ao.ktx2"
+        }
+      },
+      "bytes": {
+        "1k": {
+          "albedo": 191077,
+          "normal": 165944,
+          "roughness": 198287,
+          "ao": 87729
+        },
+        "2k": {
+          "albedo": 720603,
+          "normal": 676306,
+          "roughness": 728761,
+          "ao": 224728
+        }
+      },
+      "sourceSha256": {
+        "1k": {
+          "albedo": "7dad1b4d0b12f0302ae1ecb50699f9927cbabee138e5914fc066a9ae37b028b0",
+          "normal": "a3107babae1018885b67e0c0a9a17419072374ff81f293f0b0d92eb64183b91b",
+          "roughness": "37d1b320f5f7036a5aa1af416f992acf271614a4b2696ed8af461f1bb35c0d8b",
+          "ao": "0d9698f9f033e3b92b70898457662b83cdd8337b059c75c10ec34c4e84697018"
+        },
+        "2k": {
+          "albedo": "89968907a4551fab766a4199afd48a37dc1c172b634e8e5f756528eebcff7cb0",
+          "normal": "5e0f9fd708643a0ac76a52e18df982dc12d46186e9f5119349fb08e0eea26f8d",
+          "roughness": "cfd1ed43c4c03b23eccdff80706ad72958d7eaf07d1c4bb92cb7a32169ef31d7",
+          "ao": "7adcd3784c11361f36f2ad1eabac1872563f0433de7829d19c89f1b3d535a567"
+        }
+      },
+      "sourceUrls": {
+        "1k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/1K-JPG/MetalPlates011_1K-JPG_Color.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/1K-JPG/MetalPlates011_1K-JPG_NormalGL.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/1K-JPG/MetalPlates011_1K-JPG_Roughness.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/1K-JPG/MetalPlates011_1K-JPG_AmbientOcclusion.jpg"
+        },
+        "2k": {
+          "albedo": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/2K-JPG/MetalPlates011_2K-JPG_Color.jpg",
+          "normal": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/2K-JPG/MetalPlates011_2K-JPG_NormalGL.jpg",
+          "roughness": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/2K-JPG/MetalPlates011_2K-JPG_Roughness.jpg",
+          "ao": "https://api.github.com/repos/zuujis-cc0/ambientcg-materials-metal-plates/contents/MetalPlates011/2K-JPG/MetalPlates011_2K-JPG_AmbientOcclusion.jpg"
+        }
+      },
+      "tiling": {
+        "1k": "assets/tiling/corroded-steel-panel-1k.webp",
+        "2k": "assets/tiling/corroded-steel-panel-2k.webp"
+      },
+      "seams": {
+        "1k": {
+          "albedo": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          },
+          "normal": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "roughness": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "ao": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          }
+        },
+        "2k": {
+          "albedo": {
+            "horizontal": 0.01,
+            "vertical": 0.01
+          },
+          "normal": {
+            "horizontal": 0.01,
+            "vertical": 0
+          },
+          "roughness": {
+            "horizontal": 0,
+            "vertical": 0
+          },
+          "ao": {
+            "horizontal": 0.01,
+            "vertical": 0.02
+          }
+        }
+      },
+      "adaptations": [
+        "Opposite-edge periodic blending in a 10% feather per side on all maps; OpenGL normal vectors are renormalized after blending."
+      ]
+    }
+  ],
+  "budget": {
+    "limitBytes": 4000000,
+    "firstScreenBytes": 2050088,
+    "firstScreenEstimate": "Hero WebP + first three mobile specimen textures + 1K concrete/rusted-metal KTX2 maps + Basis transcoder (worst-case; AVIF is usually smaller).",
+    "basisBytes": 584862,
+    "textureBytes": 1292916,
+    "heroBytes": 68346,
+    "firstThreeSpecimenBytes": 103964
+  }
+}

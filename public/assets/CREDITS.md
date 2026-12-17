@@ -1,44 +1,49 @@
-# THE DESCENT — asset credits
+# THE DESCENT — asset credits and licensing
 
-## Original imagery
+**Imagery is fictional and AI-assisted.** No real brands, logos, trademarks, people, credentials, malware code, or website layouts are used in the new artwork. The project is strictly for educational purposes and awareness.
 
-All imagery below was generated for THE DESCENT using Arena’s image generation tool. No real people, brands, or logos were requested. The artwork is original generated material; no third-party photograph was used. PNG originals are kept in ignored `artifacts/originals/`; served assets are optimized WebP.
+## AI imagery
 
-| Asset | Use |
-| --- | --- |
-| `public/assets/chamber-mirror-gate.webp` | Mirror Gate / unique specimen 001 |
-| `public/assets/chamber-signal-ledger.webp` | Signal Ledger / unique specimen 002 |
-| `public/assets/chamber-blackglass-relay.webp` | Blackglass Relay / unique specimen 003 |
-| `public/assets/chamber-quiet-warrant.webp` | Quiet Warrant / unique specimen 004 |
-| `public/assets/chamber-hollow-vault.webp` | Hollow Vault / unique specimen 005 |
-| `public/assets/chamber-night-escrow.webp` | Night Escrow / unique specimen 006 |
-| `public/assets/chamber-harbor-mirror.webp` | Harbor Mirror / unique specimen 007 |
-| `public/assets/chamber-paper-lantern.webp` | Paper Lantern / unique specimen 008 |
-| `public/assets/chamber-static-beacon.webp` | Static Beacon / unique specimen 009 |
-| `public/assets/chamber-witness-seal.webp` | Witness Seal / unique specimen 010 |
-| `public/assets/specimen-phishing.webp` | Clearwater Control / unique specimen 011 |
-| `public/assets/specimen-marketplace.webp` | Open Ledger Control / unique specimen 012 |
-| `public/assets/descent-corridor.webp` | Overview only |
-| `public/assets/specimen-seized.webp` | Archive banner only |
-| `public/assets/forensic-terminal.webp` | Safety page only |
+- Tool: Arena image generation (`generate_image`).
+- Model/version: not disclosed by the tool; it presented two model candidates per prompt, but did not return their identifiers. No model name/version is guessed.
+- Native candidates: two per prompt. The selected option is recorded per asset in `assets/manifest.json`.
+- Seed: the tool does not expose or enforce a native seed. The filename seed is the requested seed and the deterministic seed used by the local Sharp grade. Four reproducible post-processing grade variations (`v1`–`v4`) are generated from the selected master; `v1` is published. They are not four independently generated native images.
+- Date: `2026-12-13` (project/session asset date, UTC; not a native model timestamp or upstream publication date).
+- Masters: `assets/source/imagery/` (selected PNG outputs, tracked for reproducibility).
+- Published: 12 specimen images in `public/assets/img/specimens/` and four environments in `public/assets/img/env/`.
+- Terms: the tool did not supply model-specific terms or an explicit license for the generated outputs. The images were generated in this project session for fictional educational use; no exclusivity, commercial redistribution rights, or third-party license is asserted. Verify applicable Arena terms before commercial redistribution. The generator's model/version and terms are deliberately marked as undisclosed rather than invented.
 
-Each specimen image is shown on its own index card and detail page; it is not reused for another specimen. The image tool limit for this turn was ten; the remaining two controls use distinct existing artwork.
+## Hard-rule review checklist
 
-## PBR textures — Poly Haven, CC0
+- [ ] Fictional training material only; no real brands, logos, trademarks, website screenshots, or site layouts.
+- [ ] No readable text, URLs, UI copy, credentials or malware code; labels are HTML/canvas overlays only.
+- [ ] No people, faces, hands, silhouettes that read as people, or recognizable individuals.
+- [ ] No gore, weapons, drugs, nudity or illegal-product imagery; menace is atmospheric only.
+- [ ] Specimens and environments match their prompts; inspect 3×3 PBR previews and preserve source licenses.
 
-The 1K diffuse, OpenGL normal, roughness, and AO maps below were downloaded from the CC0 GitHub mirrors of Poly Haven and converted to WebP. No real logos, brands, text, or people are present in the maps.
+The asset-specific checklist is in [`assets/REVIEW.md`](REVIEW.md).
 
-| Asset | Author / source | License |
-| --- | --- | --- |
-| `public/assets/textures/concrete-*.webp` | Concrete Floor Worn 001 by Dimitrios Savva and Rico Cilliers; [Poly Haven source](https://polyhaven.com/a/concrete_floor_worn_001), [CC0 mirror](https://github.com/zuujis-cc0/polyhaven-textures-concrete/tree/main/concrete_floor_worn_001/1k) | CC0 1.0 |
-| `public/assets/textures/rust-*.webp` | Rusty Metal 02 by Rob Tuytel; [Poly Haven source](https://polyhaven.com/a/rusty_metal_02), [CC0 mirror](https://github.com/zuujis-cc0/polyhaven-textures-metal/tree/main/rusty_metal_02/1k) | CC0 1.0 |
-| Procedural dust, embers, grain, and placeholder slab screens | Original runtime shaders/canvas work in `src/scene/` | Original work; CC0 dedication |
-| Brand mark and interface icons | Original inline SVG geometry | Original work; CC0 dedication |
+## CC0 PBR sources
 
-## Fonts
+The following source sets are downloaded from the CC0 GitHub mirrors of Poly Haven and ambientCG. The mirrors include the CC0 1.0 legal code (also copied to `assets/licenses/CC0-1.0.txt`). CC0 permits use, modification and redistribution, including commercial use, without attribution; attribution is provided here for provenance. The intended educational use is permitted.
 
-Bebas Neue, Space Grotesk, and JetBrains Mono are self-hosted through Fontsource under the SIL Open Font License 1.1. No font service is called at runtime.
+| Set | Source | License | Adaptation |
+| --- | --- | --- | --- |
+| `concrete-wet` | Poly Haven **Concrete Floor Worn 001** by Dimitrios Savva and Rico Cilliers; [source](https://polyhaven.com/a/concrete_floor_worn_001), [CC0 mirror](https://github.com/zuujis-cc0/polyhaven-textures-concrete/tree/main/concrete_floor_worn_001) | CC0 1.0 | Roughness multiplied by 0.72 for a wet appearance; albedo/normal/AO unchanged. |
+| `rusted-metal` | Poly Haven **Rusty Metal 02** by Rob Tuytel; [source](https://polyhaven.com/a/rusty_metal_02), [CC0 mirror](https://github.com/zuujis-cc0/polyhaven-textures-metal/tree/main/rusty_metal_02) | CC0 1.0 | 10% opposite-edge feather on all maps for seamless tiling; OpenGL normal renormalized. |
+| `cracked-asphalt` | ambientCG **Asphalt022**; [source](https://ambientcg.com/view?id=Asphalt022), [CC0 mirror](https://github.com/zuujis-cc0/ambientcg-materials-asphalt/tree/main/Asphalt022) | CC0 1.0 | 8% opposite-edge feather on all maps for seamless tiling; OpenGL normal renormalized. |
+| `corroded-steel-panel` | ambientCG **MetalPlates011**; [source](https://ambientcg.com/view?id=MetalPlates011), [CC0 mirror](https://github.com/zuujis-cc0/ambientcg-materials-metal-plates/tree/main/MetalPlates011) | CC0 1.0 | 10% opposite-edge feather on all maps for seamless tiling; OpenGL normal renormalized. |
+| `black-glass` | Original periodic procedural material (seed `1728`) generated by the project; no AI or third-party image used | CC0 1.0 dedication for this original procedural work | Albedo, OpenGL normal, roughness and AO generated analytically; seamless by construction. |
 
-## Archive
+All sets include 1K and 2K albedo, OpenGL normal, roughness and AO maps. KTX2 files are encoded with Khronos `toktx` 4.4.0 via `ktx2tools` 1.1.0 (MIT wrapper); albedo is sRGB, data maps are linear. The 3×3 tiling previews are in `assets/tiling/`; edge diagnostics and original source hashes are in the manifest. The feathered native maps retain their source patterns away from the edges, and no AI-derived PBR map is used. The live tunnel uses 1K concrete/rusted-metal KTX2 with WebP fallback; the other sets are delivered for tunnel use and are listed in the manifest.
 
-The link headings and addresses were supplied by the user in `deeplinks categorized.txt` and `deeplinks uncategorized.txt`. Source order and categorized repeats are preserved; cross-source repeats are skipped while provenance is tracked. Explicit or potential child-exploitation references are withheld. No destination is visited or verified.
+## Runtime tools and fonts
+
+- Three.js 0.187 and its Basis Universal transcoder are used for KTX2 loading. Three.js is MIT; the Basis Universal transcoder is Apache-2.0. The bundled transcoder README is in `public/assets/tex/basis/README.md`.
+- Sharp 0.35.6 (Apache-2.0) performs resizing, grading, LQIP generation and tiling previews.
+- Bebas Neue, Space Grotesk and JetBrains Mono are self-hosted through Fontsource under the SIL Open Font License 1.1.
+- The original inline SVG brand mark and interface icons are project work; no third-party logo is used.
+
+## Legacy assets and archive
+
+Older chamber/terminal assets remain in `public/assets/` for compatibility but are not used for the new numbered specimen imagery. They were generated in earlier project work with Arena's image tool; no model/version or native seed was recorded for those legacy files. The supplied link archive is separate from imagery and is not verified or endorsed.

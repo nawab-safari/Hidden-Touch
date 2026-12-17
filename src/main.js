@@ -7,6 +7,7 @@ import './styles.css';
 import '../layout.css';
 import '../components.css';
 import './pages.css';
+import './imagery.css';
 import 'lenis/dist/lenis.css';
 import './anim/animations.css';
 import { initUI, showToast } from './ui.js';

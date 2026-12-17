@@ -1,20 +1,14 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { specimenProgress } from './CameraRig.js';
+import { disposeTunnelTextures, tunnelTexture } from './textures.js';
 
-function texture(path, color = false) {
-  const map = new THREE.TextureLoader().load(path);
-  map.wrapS = map.wrapT = THREE.RepeatWrapping;
-  map.anisotropy = 4;
-  if (color) map.colorSpace = THREE.SRGBColorSpace;
-  return map;
-}
-
-function materialSet(kind, roughness, metalness) {
-  const map = texture(`/assets/textures/${kind}-diff.webp`, true);
-  const normalMap = texture(`/assets/textures/${kind}-nor_gl.webp`);
-  const roughnessMap = texture(`/assets/textures/${kind}-rough.webp`);
-  const aoMap = texture(`/assets/textures/${kind}-ao.webp`);
+function materialSet(kind, roughness, metalness, renderer) {
+  const set=kind==='concrete'?'concrete-wet':'rusted-metal';
+  const map = tunnelTexture(renderer,set,'albedo',`/assets/textures/${kind}-diff.webp`,true);
+  const normalMap = tunnelTexture(renderer,set,'normal',`/assets/textures/${kind}-nor_gl.webp`);
+  const roughnessMap = tunnelTexture(renderer,set,'roughness',`/assets/textures/${kind}-rough.webp`);
+  const aoMap = tunnelTexture(renderer,set,'ao',`/assets/textures/${kind}-ao.webp`);
   const material = new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, aoMap, roughness, metalness, normalScale: new THREE.Vector2(.6,.6), aoMapIntensity: .75, side: THREE.DoubleSide });
   return { material, maps: [map, normalMap, roughnessMap, aoMap] };
 }
@@ -39,8 +33,8 @@ function strip(curve, a, b, repeat = 22) {
 export class World {
   constructor(scene, curve, count, renderer) {
     this.scene = scene; this.curve = curve; this.count = count; this.reduced = false; this.textures = []; this.geometries = []; this.materials = [];
-    const concrete = materialSet('concrete', .58, .08);
-    const rust = materialSet('rust', .72, .62);
+    const concrete = materialSet('concrete', .58, .08, renderer);
+    const rust = materialSet('rust', .72, .62, renderer);
     this.textures.push(...concrete.maps,...rust.maps); this.materials.push(concrete.material,rust.material);
     const floorMaterial=concrete.material.clone(); floorMaterial.roughness=.32; floorMaterial.metalness=.18; floorMaterial.envMapIntensity=.75; this.materials.push(floorMaterial);
     const floor = new THREE.Mesh(strip(curve,[-5.6,-1.8],[5.6,-1.8],30),floorMaterial);
@@ -86,5 +80,5 @@ export class World {
     const rare=!this.reduced&&Math.sin(time*1.7)>.998; this.fluorescent.emissiveIntensity=rare ? .65 : 1.55;
   }
 
-  dispose() { this.geometries.forEach((geometry)=>geometry.dispose()); this.materials.forEach((material)=>material.dispose()); this.textures.forEach((map)=>map.dispose()); this.environment?.dispose(); }
+  dispose() { this.geometries.forEach((geometry)=>geometry.dispose()); this.materials.forEach((material)=>material.dispose()); this.textures.forEach((map)=>map.dispose()); this.environment?.dispose(); disposeTunnelTextures(); }
 }

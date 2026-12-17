@@ -55,7 +55,7 @@ export class Specimen {
 
   loadTexture() {
     if(this.loaded||this.loading||!this.data.image) return; this.loading=true;
-    new THREE.TextureLoader().load(this.data.image,(map)=>{ if(this.disposed){map.dispose();return;} map.colorSpace=THREE.SRGBColorSpace; map.anisotropy=4; this.screenMaterial.uniforms.uMap.value?.dispose?.(); this.texture=map; this.screenMaterial.uniforms.uMap.value=map; this.loaded=true; },undefined,()=>{this.loading=false;});
+    new THREE.TextureLoader().load(this.data.imageMobile || this.data.image,(map)=>{ if(this.disposed){map.dispose();return;} map.colorSpace=THREE.SRGBColorSpace; map.anisotropy=4; this.screenMaterial.uniforms.uMap.value?.dispose?.(); this.texture=map; this.screenMaterial.uniforms.uMap.value=map; this.loaded=true; },undefined,()=>{this.loading=false;});
   }
 
   setState(state) {

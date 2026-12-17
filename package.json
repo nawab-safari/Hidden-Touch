@@ -9,7 +9,11 @@
     "preview": "vite preview --host 0.0.0.0",
     "test": "node --test tests/*.test.mjs",
     "test:browser": "node scripts/smoke.mjs",
-    "import:links": "node scripts/import-links.mjs"
+    "import:links": "node scripts/import-links.mjs",
+    "assets:images": "node scripts/process-imagery.mjs",
+    "assets:textures": "node scripts/process-textures.mjs",
+    "assets": "npm run assets:images && npm run assets:textures",
+    "assets:check": "node scripts/process-imagery.mjs --check && node scripts/process-textures.mjs --check"
   },
   "dependencies": {
     "@fontsource-variable/space-grotesk": "5.3.1",
@@ -21,7 +25,9 @@
   },
   "devDependencies": {
     "@sparticuz/chromium": "131.0.1",
+    "ktx2tools": "1.1.0",
     "playwright-core": "1.50.1",
+    "sharp": "0.35.6",
     "vite": "^8.4.2"
   }
 }

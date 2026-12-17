@@ -11,13 +11,22 @@
       "The page demands an urgent sign-in.",
       "There is no independent way to verify the request."
     ],
-    "image": "/assets/chamber-mirror-gate.webp",
+    "image": "/assets/img/specimens/spec-001-phishing-clone_s1234.webp",
     "anatomy": [
       "The page imitates a known workflow without using a real brand.",
       "The address and certificate identity do not match the claimed service.",
       "A form captures credentials before redirecting to a plausible-looking page."
     ],
-    "imageAlt": "A cracked black-glass authentication mirror in a red-lit underground archive"
+    "imageAlt": "A cracked monitor with abstract glitch bands and a rusted fishing hook in a red-lit server room",
+    "imageMobile": "/assets/img/specimens/spec-001-phishing-clone_s1234-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAA8APwFwsE6rJyUiMAgBYCAJQBdgAwuwrSdqGhgAAP7svXKBy09aTS3W8LkV0LtZHsDX+P0iD5N/y2EgAA==",
+    "imageSeed": 1234,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-001-phishing-clone_s1234-mobile.webp 800w, /assets/img/specimens/spec-001-phishing-clone_s1234.webp 1600w"
   },
   {
     "id": "002",
@@ -31,13 +40,22 @@
       "Payment is requested outside a protected checkout.",
       "Reviews and seller history cannot be verified."
     ],
-    "image": "/assets/chamber-signal-ledger.webp",
+    "image": "/assets/img/specimens/spec-002-scam-marketplace_s2345.webp",
     "anatomy": [
       "The listing borrows credibility from generic ratings and stock imagery.",
       "The checkout redirects to an unrelated payment request.",
       "The seller disappears once funds are transferred."
     ],
-    "imageAlt": "A broken wireframe cart above a corroded marketplace counter"
+    "imageAlt": "An empty warehouse counter and a wooden crate beneath a red-glowing abstract monitor",
+    "imageMobile": "/assets/img/specimens/spec-002-scam-marketplace_s2345-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAA8APwFqrE6rJiQiMAgBYCAJZQAAW+j49Jx8JFAA/uzXfL224iC8w4P9w+K0/8FY3MxaNZUrfmoMhPg3RkAA",
+    "imageSeed": 2345,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-002-scam-marketplace_s2345-mobile.webp 800w, /assets/img/specimens/spec-002-scam-marketplace_s2345.webp 1600w"
   },
   {
     "id": "003",
@@ -51,13 +69,22 @@
       "The file type does not match its description.",
       "The page pressures you to disable protection."
     ],
-    "image": "/assets/chamber-blackglass-relay.webp",
+    "image": "/assets/img/specimens/spec-003-malware-host_s3456.webp",
     "anatomy": [
       "The page presents a fake update or document preview.",
       "A disguised executable is delivered through a redirect chain.",
       "The installer asks for broad permissions unrelated to the task."
     ],
-    "imageAlt": "A spiky black-glass polyhedron above an abandoned server pedestal"
+    "imageAlt": "A dark server rack overgrown with crystalline spikes and a red-lit monitor of abstract noise",
+    "imageMobile": "/assets/img/specimens/spec-003-malware-host_s3456-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAA8APwForE6rJaQiMAgBYCAJYwCsMoACs+1IEy1gyeYAAP7s+7uus5nq3C09fXLMi7pzmhe53RcmBnVr/9CJwBhvn0t8HTc6ZwBUz4bhlPAA",
+    "imageSeed": 3456,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-003-malware-host_s3456-mobile.webp 800w, /assets/img/specimens/spec-003-malware-host_s3456.webp 1600w"
   },
   {
     "id": "004",
@@ -71,13 +98,22 @@
       "There is no independently verifiable case reference.",
       "The page asks you to click a recovery link."
     ],
-    "image": "/assets/chamber-quiet-warrant.webp",
+    "image": "/assets/img/specimens/spec-004-seized-site_s4567.webp",
     "anatomy": [
       "A stark notice creates a sense of authority and urgency.",
       "The page offers a recovery or appeal link outside the notice.",
       "Verify any legal claim through an independent official channel."
     ],
-    "imageAlt": "A sealed archive door with heavy chains and an amber warning light"
+    "imageAlt": "A chained black monitor with an abstract amber hazard pattern in an evidence room",
+    "imageMobile": "/assets/img/specimens/spec-004-seized-site_s4567-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoYAA8APwFurk+rJqQiMAgBYCAJYwAAV/54cNzrBIwhjAAA/vDe81EnpvNi0Hcmx9WTbwfDbKAMe3op7Z9yRNYAAAA=",
+    "imageSeed": 4567,
+    "imageRisk": "suspicious",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-004-seized-site_s4567-mobile.webp 800w, /assets/img/specimens/spec-004-seized-site_s4567.webp 1600w"
   },
   {
     "id": "005",
@@ -91,13 +127,22 @@
       "The page claims your account will close immediately.",
       "The destination is unrelated to the original service."
     ],
-    "image": "/assets/chamber-hollow-vault.webp",
+    "image": "/assets/img/specimens/spec-005-credential-harvester_s5678.webp",
     "anatomy": [
       "The lure references a supposed account or security incident.",
       "A staged verification form collects sensitive values.",
       "The flow ends with a generic success message to hide the capture."
     ],
-    "imageAlt": "A fragmented glass key floating above a dark vault"
+    "imageAlt": "A brass key dissolving into red particles above an abstract dark console",
+    "imageMobile": "/assets/img/specimens/spec-005-credential-harvester_s5678-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAA8APwFwrk+rJqQiMAgBYCAJZQCw7BicUF97xhYAAP7xbN/faVdYi/4Bdva8WkOsyCD41AwudEvI47VDmFHwke1gAA==",
+    "imageSeed": 5678,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-005-credential-harvester_s5678-mobile.webp 800w, /assets/img/specimens/spec-005-credential-harvester_s5678.webp 1600w"
   },
   {
     "id": "006",
@@ -111,13 +156,22 @@
       "Funds must be released before inspection.",
       "The service cannot be verified independently."
     ],
-    "image": "/assets/chamber-night-escrow.webp",
+    "image": "/assets/img/specimens/spec-006-fake-escrow_s6789.webp",
     "anatomy": [
       "The seller introduces a third party that appears independent.",
       "The checkout asks for a direct or irreversible transfer.",
       "The escrow identity and transaction trail cannot be confirmed."
     ],
-    "imageAlt": "A broken circular vault door in a red-lit underground chamber"
+    "imageAlt": "A cracked steel vault door and an amber padlock-shaped glow in a concrete bunker",
+    "imageMobile": "/assets/img/specimens/spec-006-fake-escrow_s6789-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYAA8APwFssE+rJiSiMAgBYCAJYwC/OBjeI4eJdXApgAD+8WwqdnVIPPtlDxK0eu4OZTczPgUEZUeDmAxMBA8qzFcVDgAA",
+    "imageSeed": 6789,
+    "imageRisk": "suspicious",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-006-fake-escrow_s6789-mobile.webp 800w, /assets/img/specimens/spec-006-fake-escrow_s6789.webp 1600w"
   },
   {
     "id": "007",
@@ -131,13 +185,22 @@
       "The address differs from a saved bookmark.",
       "No independent confirmation is available."
     ],
-    "image": "/assets/chamber-harbor-mirror.webp",
+    "image": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890.webp",
     "anatomy": [
       "Compare the destination with a known bookmark or official channel.",
       "Check whether the page requests data the workflow does not need.",
       "Pause before entering anything when the origin is unclear."
     ],
-    "imageAlt": "A cracked mirror reflecting an amber hook in a flooded corridor"
+    "imageAlt": "Rows of identical dark monitors with abstract amber glitches reflected on a wet floor",
+    "imageMobile": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAA8APwFqrU6rJiQiMAgBYCAJZwAAW7W9ey7CKO0i8wAA/vEJPiclJ3GjkOhqF7onxIuQfrZZphQFWVDB78Ddg6uDQAAA",
+    "imageSeed": 7890,
+    "imageRisk": "suspicious",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-007-counterfeit-storefront_s7890-mobile.webp 800w, /assets/img/specimens/spec-007-counterfeit-storefront_s7890.webp 1600w"
   },
   {
     "id": "008",
@@ -151,13 +214,22 @@
       "Photos appear across unrelated listings.",
       "Support refuses to explain refund terms."
     ],
-    "image": "/assets/chamber-paper-lantern.webp",
+    "image": "/assets/img/specimens/spec-008-fake-support-page_s8901.webp",
     "anatomy": [
       "Review the seller and listing history independently.",
       "Look for repeated imagery and copied descriptions.",
       "Confirm refund and dispute terms before any payment."
     ],
-    "imageAlt": "A broken wireframe crate beneath a dim amber lantern"
+    "imageAlt": "An old telephone headset and an abstract amber chat silhouette on a dark office desk",
+    "imageMobile": "/assets/img/specimens/spec-008-fake-support-page_s8901-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoYAA8APwFqrk6rJiQiMAgBYCAJYgCsACHgGFCfD6mZoZAAAP7vRBYmA7+BR/TS9pXvRKc2+O12AeeWMSBDYAAA",
+    "imageSeed": 8901,
+    "imageRisk": "suspicious",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-008-fake-support-page_s8901-mobile.webp 800w, /assets/img/specimens/spec-008-fake-support-page_s8901.webp 1600w"
   },
   {
     "id": "009",
@@ -171,13 +243,22 @@
       "No publisher or checksum is provided.",
       "The page uses an unexpected file extension."
     ],
-    "image": "/assets/chamber-static-beacon.webp",
+    "image": "/assets/img/specimens/spec-009-typosquat-clone_s9012.webp",
     "anatomy": [
       "Follow the origin of the file, not only its filename.",
       "Check whether the publisher provides a verifiable checksum.",
       "Do not execute a file whose source is unclear."
     ],
-    "imageAlt": "A spiky black-glass object in an amber-lit underground tunnel"
+    "imageAlt": "Two dark monitors side by side, one cracked and glowing red, reflected in a wet floor",
+    "imageMobile": "/assets/img/specimens/spec-009-typosquat-clone_s9012-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoYAA8ALsGAwGAjqysrCwDASgCdAELz9qZuzDB2rnEAAP73gcp85qG5FZQ2K3qr6AW64ky/MqYH7zRsrWSNvFZaOvmPAAAA",
+    "imageSeed": 9012,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-009-typosquat-clone_s9012-mobile.webp 800w, /assets/img/specimens/spec-009-typosquat-clone_s9012.webp 1600w"
   },
   {
     "id": "010",
@@ -191,13 +272,22 @@
       "It asks visitors to submit personal details.",
       "It links to an unrelated appeal or recovery service."
     ],
-    "image": "/assets/chamber-witness-seal.webp",
+    "image": "/assets/img/specimens/spec-010-ransom-page_s1012.webp",
     "anatomy": [
       "Treat the notice as unverified until independently confirmed.",
       "Do not submit data through links embedded in the notice.",
       "Use a known official channel to verify the claim."
     ],
-    "imageAlt": "A sealed evidence door with hanging chains in amber fog"
+    "imageAlt": "A red-glowing monitor inside a chain-link cage with an abstract ring and no numbers",
+    "imageMobile": "/assets/img/specimens/spec-010-ransom-page_s1012-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAwCdASoYAA8APwFsrE6rJiQiMAgBYCAJYwC06CFr4/E8bFUH6K2EAP7wy4JnvUHHFoSVIdk1WTvFy/hcjy6GqyWoK7UwYFW8OoAA",
+    "imageSeed": 1012,
+    "imageRisk": "harmful",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-010-ransom-page_s1012-mobile.webp 800w, /assets/img/specimens/spec-010-ransom-page_s1012.webp 1600w"
   },
   {
     "id": "011",
@@ -211,13 +301,22 @@
       "The page clearly identifies itself as a training control.",
       "No external payment or download is required."
     ],
-    "image": "/assets/specimen-phishing.webp",
+    "image": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123.webp",
     "anatomy": [
       "The control is fictional and contains no real credential collection.",
       "The interface explains its purpose before any interaction.",
       "It demonstrates how to recognize a safer, transparent workflow."
     ],
-    "imageAlt": "A fictional black-glass credential control in a dark terminal chamber"
+    "imageAlt": "A clean dark monitor with an abstract green padlock in a calm forensic lab",
+    "imageMobile": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAwCdASoYAA8APwFsrU6rJiQiMAgBYCAJYwC2yDKK3r5EAgAA/u9fmrt6f6K0O/+erh+w6HonfKe/KKr1MQJS6CAAAA==",
+    "imageSeed": 1123,
+    "imageRisk": "verified-safe",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-011-verified-control-official-portal_s1123-mobile.webp 800w, /assets/img/specimens/spec-011-verified-control-official-portal_s1123.webp 1600w"
   },
   {
     "id": "012",
@@ -231,12 +330,21 @@
       "The example labels its fictional status clearly.",
       "No private data or wallet access is requested."
     ],
-    "image": "/assets/specimen-marketplace.webp",
+    "image": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223.webp",
     "anatomy": [
       "The control explains the process without accepting funds.",
       "It shows how to check identity and terms independently.",
       "It is a fictional comparison point, not a real service."
     ],
-    "imageAlt": "A fictional transparent escrow control above an unmarked crate"
+    "imageAlt": "A sleek black glass console with an abstract green shield and a steady light ring",
+    "imageMobile": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223-mobile.webp",
+    "imagePlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwBACdASoYAA8APwFsrk+rJiQiMAgBYCAJQBdmUABoj87LkxGx2AaM+wAA/vKomksoXyVgcfeJaYrhIB8rTm+BYWaxA2hVXoAAAA==",
+    "imageSeed": 1223,
+    "imageRisk": "verified-safe",
+    "imageWidth": 1600,
+    "imageHeight": 1000,
+    "imageMobileWidth": 800,
+    "imageMobileHeight": 500,
+    "imageSrcset": "/assets/img/specimens/spec-012-verified-control-secure-login_s1223-mobile.webp 800w, /assets/img/specimens/spec-012-verified-control-secure-login_s1223.webp 1600w"
   }
 ]
