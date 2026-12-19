@@ -1,6 +1,4 @@
 .animations-ready .page { animation: none; }
-.animations-ready .site-header.is-nav-hidden { pointer-events: none; }
-.animations-ready .site-header.is-nav-hidden:focus-within { pointer-events: auto; }
 .anim-route-exit { animation: none !important; }
 .anim-scroll-locked { overscroll-behavior: none; }
 
