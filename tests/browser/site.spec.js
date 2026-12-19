@@ -29,6 +29,20 @@ test('404, canonical metadata, and skip link are usable', async ({page})=>{
   await ready(page,'/missing');await expect(page.locator('h1')).toContainText('THIS PATH ENDS HERE');await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex,nofollow');await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',/\/missing$/);await page.keyboard.press('Tab');await expect(page.locator('.skip-link')).toBeFocused();await page.keyboard.press('Enter');await expect(page.locator('#page-content')).toBeFocused();await expect(page.locator('.imagery-disclaimer')).toHaveText(disclaimer);
 });
 
+test('route metadata, structured data, and archive pagination stay synchronized', async ({page})=>{
+  await ready(page,'/briefing');
+  await expect(page).toHaveTitle('Briefing — THE DESCENT');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',/\/briefing$/);
+  const briefing=JSON.parse(await page.locator('#structured-data').textContent());
+  expect(briefing['@graph'].some((item)=>item['@type']==='WebPage'&&item.url.endsWith('/briefing'))).toBeTruthy();
+  await ready(page,'/specimens/001');
+  await expect(page).toHaveTitle('Mirror Gate — THE DESCENT');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',/\/specimens\/001$/);
+  await ready(page,'/archive?page=2');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content','noindex,follow');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',/\/archive$/);
+});
+
 test('static fallback and persistent Reduce effects control work', async ({page})=>{
   await page.emulateMedia({reducedMotion:'no-preference'});await ready(page,'/');await expect(page.locator('body')).toHaveClass(/scene-fallback/);await expect(page.locator('#scene-canvas')).toBeHidden();const toggle=page.locator('#effects-toggle');await toggle.click();await expect(toggle).toHaveAttribute('aria-pressed','true');await page.reload();await expect(toggle).toHaveAttribute('aria-pressed','true');await expect(page.locator('html')).toHaveClass(/reduce-effects/);await noOverflow(page);
 });

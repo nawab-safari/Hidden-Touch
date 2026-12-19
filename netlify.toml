@@ -4,59 +4,59 @@
 
 [[redirects]]
   from = "/briefing"
-  to = "/index.html"
+  to = "/briefing/index.html"
   status = 200
 [[redirects]]
   from = "/specimens"
-  to = "/index.html"
+  to = "/specimens/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/001"
-  to = "/index.html"
+  to = "/specimens/001/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/002"
-  to = "/index.html"
+  to = "/specimens/002/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/003"
-  to = "/index.html"
+  to = "/specimens/003/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/004"
-  to = "/index.html"
+  to = "/specimens/004/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/005"
-  to = "/index.html"
+  to = "/specimens/005/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/006"
-  to = "/index.html"
+  to = "/specimens/006/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/007"
-  to = "/index.html"
+  to = "/specimens/007/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/008"
-  to = "/index.html"
+  to = "/specimens/008/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/009"
-  to = "/index.html"
+  to = "/specimens/009/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/010"
-  to = "/index.html"
+  to = "/specimens/010/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/011"
-  to = "/index.html"
+  to = "/specimens/011/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/012"
-  to = "/index.html"
+  to = "/specimens/012/index.html"
   status = 200
 [[redirects]]
   from = "/specimens/01"
@@ -144,39 +144,39 @@
   status = 301
 [[redirects]]
   from = "/archive"
-  to = "/index.html"
+  to = "/archive/index.html"
   status = 200
 [[redirects]]
   from = "/archive/categorized"
-  to = "/index.html"
+  to = "/archive/categorized/index.html"
   status = 200
 [[redirects]]
   from = "/archive/uncategorized"
-  to = "/index.html"
+  to = "/archive/uncategorized/index.html"
   status = 200
 [[redirects]]
   from = "/archive/page/:page"
-  to = "/index.html"
+  to = "/archive/page/index.html"
   status = 200
 [[redirects]]
   from = "/archive/categorized/page/:page"
-  to = "/index.html"
+  to = "/archive/categorized/page/index.html"
   status = 200
 [[redirects]]
   from = "/archive/uncategorized/page/:page"
-  to = "/index.html"
+  to = "/archive/uncategorized/page/index.html"
   status = 200
 [[redirects]]
   from = "/safety"
-  to = "/index.html"
+  to = "/safety/index.html"
   status = 200
 [[redirects]]
   from = "/credits"
-  to = "/index.html"
+  to = "/credits/index.html"
   status = 200
 [[redirects]]
   from = "/quiz"
-  to = "/index.html"
+  to = "/quiz/index.html"
   status = 200
 [[redirects]]
   from = "/*"
