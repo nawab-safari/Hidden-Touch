@@ -67,34 +67,32 @@ export function initSpecimensAnimation({ scene, reduced = false, mobile = false,
     if (reduced || mobile) {
       enter.fromTo(card, { opacity: .65 }, { opacity: 1, duration: .3, clearProps: 'opacity' });
       if (flags.length) enter.fromTo(flags, { opacity: .65 }, { opacity: 1, duration: .3, stagger: .08, clearProps: 'opacity' }, 0);
-      leave.to(card, { opacity: .25, duration: .3 });
+      leave.to(card, { opacity: .75, duration: .3 });
     } else {
-      enter.fromTo(card, { x: side * 75, z: -200, rotateY: 18 * side, opacity: .05 }, { x: 0, z: 0, rotateY: 0, opacity: 1, duration: .75, clearProps: 'transform,opacity' }, 0);
-      if (count) { const counter = { value: 0 }; enter.fromTo(count, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .5, clearProps: 'transform,opacity' }, .06); enter.to(counter, { value: index + 1, duration: .5, ease: 'none', onUpdate: () => { count.textContent = String(Math.round(counter.value)).padStart(3, '0'); } }, .06); }
+      enter.fromTo(card, { x: side * 75, z: -200, rotateY: 18 * side, opacity: .75 }, { x: 0, z: 0, rotateY: 0, opacity: 1, duration: .75, clearProps: 'transform,opacity' }, 0);
+      if (count) { const counter = { value: 0 }; enter.fromTo(count, { opacity: .75, y: 16 }, { opacity: 1, y: 0, duration: .5, clearProps: 'transform,opacity' }, .06); enter.to(counter, { value: index + 1, duration: .5, ease: 'none', onUpdate: () => { count.textContent = String(Math.round(counter.value)).padStart(3, '0'); } }, .06); }
       if (badge) {
         enter.call(() => badge.classList.add('is-badge-ring'), [], .1);
         enter.call(() => badge.classList.remove('is-badge-ring'), [], .8);
-        enter.fromTo(badge, { scale: 1.6, opacity: .1 }, { scale: 1, opacity: 1, duration: .55, ease: 'back.out(1.5)', clearProps: 'transform,opacity' }, .1);
-        enter.to(badge, { x: 2, duration: .04, repeat: 3, yoyo: true, ease: 'steps(1)' }, .38);
+        enter.fromTo(badge, { scale: 1.6, opacity: .75 }, { scale: 1, opacity: 1, duration: .55, ease: 'back.out(1.5)', clearProps: 'transform,opacity' }, .1);
+        enter.to(badge, { x: 2, duration: .18, yoyo: true, repeat: 1, ease: 'power1.inOut' }, .38);
         enter.to(badge, { x: 0, duration: .08, clearProps: 'transform' }, .54);
       }
       if (flags.length) {
         enter.call(() => flags.forEach((flag) => flag.classList.add('is-flag-wipe')), [], .22);
         enter.call(() => flags.forEach((flag) => flag.classList.remove('is-flag-wipe')), [], .85);
-        enter.fromTo(flags, { clipPath: 'inset(0 100% 0 0)', opacity: .1 }, { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: .45, stagger: .08, clearProps: 'clip-path,opacity' }, .22);
+        enter.fromTo(flags, { clipPath: 'inset(0 100% 0 0)', opacity: .75 }, { clipPath: 'inset(0 0% 0 0)', opacity: 1, duration: .45, stagger: .08, clearProps: 'clip-path,opacity' }, .22);
       }
       if (image) {
         enter.fromTo(image, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', duration: .65, clearProps: 'clip-path' }, .12);
         const parallax = gsap.fromTo(image, { yPercent: -7 }, { yPercent: 7, ease: 'none', scrollTrigger: { trigger: card, start: 'top bottom', end: 'bottom top', scrub: .6, invalidateOnRefresh: true } });
         tweens.push(parallax);
       }
-      leave.to(card, { z: -130, opacity: .25, duration: .55, filter: 'blur(6px)' });
+      leave.to(card, { z: -130, opacity: .75, duration: .55, filter: 'blur(6px)' });
       if (risk(card) === 'harmful') {
         const pulse = gsap.timeline({ repeat: -1, repeatDelay: 11, delay: 3, paused: true });
-        pulse.to(card, { borderColor: 'rgba(255,46,77,.75)', textShadow: '0 0 9px rgba(255,46,77,.6)', duration: .08 })
-          .to(card, { borderColor: 'rgba(255,46,77,.2)', textShadow: '0 0 0 transparent', duration: .08 })
-          .to(card, { borderColor: 'rgba(255,46,77,.65)', textShadow: '0 0 6px rgba(255,46,77,.5)', duration: .08 })
-          .to(card, { borderColor: 'rgba(255,46,77,.2)', textShadow: '0 0 0 transparent', duration: .3 });
+        pulse.to(card, { borderColor: 'rgba(255,46,77,.65)', textShadow: '0 0 6px rgba(255,46,77,.4)', duration: .45 })
+          .to(card, { borderColor: 'rgba(255,46,77,.2)', textShadow: '0 0 0 transparent', duration: .65 });
         tweens.push(pulse); riskTweens.set(card, pulse);
       }
       if (risk(card) === 'suspicious') {
@@ -138,7 +136,7 @@ export function initSpecimensAnimation({ scene, reduced = false, mobile = false,
     const parts = [...dialog.querySelectorAll('[data-gsap^="modal-"]')];
     modalTimeline = gsap.timeline();
     if (reduced || mobile) modalTimeline.fromTo(parts, { opacity: .65 }, { opacity: 1, duration: .3, stagger: .05, clearProps: 'opacity' });
-    else modalTimeline.fromTo(parts, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .42, stagger: .12, clearProps: 'transform,opacity' }, .15);
+    else modalTimeline.fromTo(parts, { opacity: .75, y: 18 }, { opacity: 1, y: 0, duration: .42, stagger: .12, clearProps: 'transform,opacity' }, .15);
     dialog.querySelector('.dialog-close')?.focus({ preventScroll: true });
   }
 
@@ -187,7 +185,7 @@ export function initSpecimensAnimation({ scene, reduced = false, mobile = false,
   const detail = document.querySelector('[data-gsap="specimen-detail"]');
   if (detail && !reduced && !mobile) {
     revealLines(detail.querySelector('.detail-copy h2'), { reduced, mobile });
-    tweens.push(gsap.fromTo(detail.querySelectorAll('.detail-copy ul li'), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .45, stagger: .08, clearProps: 'transform,opacity' }));
+    tweens.push(gsap.fromTo(detail.querySelectorAll('.detail-copy ul li'), { opacity: .75, y: 12 }, { opacity: 1, y: 0, duration: .45, stagger: .08, clearProps: 'transform,opacity' }));
   }
 
   return { setActive(index) { setActive(cards.find((card) => indexOf(card) === index)); }, kill() { controller.abort(); triggers.forEach((trigger) => trigger.kill()); tweens.forEach(killTween); modalFlip?.kill(); modalTimeline?.kill(); if (dialog?.open) dialog.close(); gsap.set(dialog, { clearProps: 'all' }); dialog?.removeAttribute('data-flip-id'); unlock?.('modal'); cards.forEach(resetCard); grid?.style.removeProperty('perspective'); } };

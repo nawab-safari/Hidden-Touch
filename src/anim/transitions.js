@@ -44,7 +44,7 @@ export function initTransitions({ reduced = false, mobile = false } = {}) {
     currentTween?.kill();
     if (reduced || mobile) { if (outgoing) { const clone = outgoing; outgoingTween = gsap.to(clone, { opacity: 0, duration: .3, onComplete: () => { clone.remove(); if (outgoing === clone) outgoing = null; } }); } currentTween = gsap.fromTo(page, { opacity: .65 }, { opacity: 1, duration: .3, clearProps: 'opacity' }); return; }
     if (outgoing) { const clone = outgoing; outgoingTween = gsap.to(clone, { scale: .92, opacity: 0, filter: 'brightness(.25)', duration: .42, ease: 'power2.in', onComplete: () => { clone.remove(); if (outgoing === clone) outgoing = null; } }); }
-    if (routeNames.has(route?.name)) currentTween = gsap.fromTo(page, { scale: .92, opacity: .15, filter: 'blur(8px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: .68, ease: 'descend', clearProps: 'transform,opacity,filter' });
+    if (routeNames.has(route?.name)) currentTween = gsap.fromTo(page, { scale: .92, opacity: .75, filter: 'blur(8px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: .68, ease: 'descend', clearProps: 'transform,opacity,filter' });
   }
 
   function gridBefore(event) {
@@ -89,7 +89,7 @@ export function initTransitions({ reduced = false, mobile = false } = {}) {
       for (const [id, snapshot] of previous.snapshots) if (!next.has(id)) cloneExit(snapshot);
       if (survivors.length && !reduced && !mobile) tweens.push(Flip.from(previous.state, { targets: survivors, duration: .55, ease: 'descend', stagger: .035, absolute: false, clearProps: 'transform,opacity' }));
       if (kind === 'archive') survivors.forEach((card) => card.dataset.animGridEntry = 'true');
-      if (entries.length) { entries.forEach((card) => card.dataset.animGridEntry = 'true'); if (reduced || mobile) tweens.push(gsap.fromTo(entries, { opacity: .65 }, { opacity: 1, duration: .3, stagger: .05, clearProps: 'opacity' })); else tweens.push(gsap.fromTo(entries, { opacity: 0, scale: .96 }, { opacity: 1, scale: 1, duration: .4, stagger: .05, clearProps: 'transform,opacity' })); }
+      if (entries.length) { entries.forEach((card) => card.dataset.animGridEntry = 'true'); if (reduced || mobile) tweens.push(gsap.fromTo(entries, { opacity: .65 }, { opacity: 1, duration: .3, stagger: .05, clearProps: 'opacity' })); else tweens.push(gsap.fromTo(entries, { opacity: .75, scale: .96 }, { opacity: 1, scale: 1, duration: .4, stagger: .05, clearProps: 'transform,opacity' })); }
     }
     if (kind === 'archive') refreshArchive();
     gridStates.delete(grid);
@@ -104,7 +104,7 @@ export function initTransitions({ reduced = false, mobile = false } = {}) {
     cards.forEach((card) => batched.add(card));
     if (reduced || mobile) { archiveBatch?.forEach?.((trigger) => trigger.kill()); archiveBatch = ScrollTrigger.batch(cards, { start: 'top 92%', once: true, onEnter(batch) { tweens.push(gsap.fromTo(batch, { opacity: .65 }, { opacity: 1, duration: .3, stagger: .04, clearProps: 'opacity' })); } }); return; }
     archiveBatch?.forEach?.((trigger) => trigger.kill());
-    archiveBatch = ScrollTrigger.batch(cards, { start: 'top 88%', once: true, onEnter(batch) { tweens.push(gsap.fromTo(batch, { opacity: 0, z: -420, y: 65, rotateX: 12 }, { opacity: 1, z: 0, y: 0, rotateX: 0, duration: .75, stagger: { amount: .8, grid: 'auto', from: 'center' }, ease: 'descend', clearProps: 'transform,opacity' })); } });
+    archiveBatch = ScrollTrigger.batch(cards, { start: 'top 88%', once: true, onEnter(batch) { tweens.push(gsap.fromTo(batch, { opacity: .75, z: -420, y: 65, rotateX: 12 }, { opacity: 1, z: 0, y: 0, rotateX: 0, duration: .75, stagger: { amount: .8, grid: 'auto', from: 'center' }, ease: 'descend', clearProps: 'transform,opacity' })); } });
   }
 
   document.addEventListener('descent:grid-before', gridBefore, { signal: controller.signal });

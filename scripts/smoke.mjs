@@ -32,7 +32,7 @@ const go = async (page, path) => { await page.goto(new URL(path, base).href, { w
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
   attach(page);
-  await go(page, '/'); await ready(page, 'home'); await animationsReady(page); await sceneReady(page); await skipIntro(page);
+  await go(page, '/?scene=1'); await ready(page, 'home'); await animationsReady(page); await sceneReady(page); await skipIntro(page);
   assert.equal(await page.title(), 'THE DESCENT — Know what lurks below.');
   assert.equal(await page.locator('#hero-title').textContent(), 'THEDESCENT.');
   await page.waitForFunction(() => { const image=document.querySelector('.home-art img'); return image?.complete && image.naturalWidth>0; });
@@ -42,6 +42,7 @@ try {
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('#atmosphere')).position), 'fixed');
   assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.site-header')).position), 'fixed');
   assert.equal(await page.evaluate(() => window.__DESCENT_SCENE__.getState().count), 12);
+  await page.keyboard.press('p'); assert.equal(await page.locator('.scene-stats').isVisible(), true); assert.ok((await page.locator('[data-stat=drawCalls]').textContent()).length); await page.keyboard.press('p'); assert.equal(await page.locator('.scene-stats').isVisible(), false);
   await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), true);
   await page.locator('[data-marker-toggle]').click(); assert.equal(await page.locator('[data-marker-toggle]').getAttribute('aria-pressed'), 'true'); assert.equal(await page.evaluate(() => document.documentElement.classList.contains('anim-markers')), true);
   await page.locator('[data-marker-toggle]').click(); await page.keyboard.press('d'); assert.equal(await page.locator('.anim-debug').isVisible(), false);
@@ -55,7 +56,7 @@ try {
   await page.locator('.main-nav a[href="/specimens"]').click(); await ready(page, 'specimens');
   assert.equal(await page.locator('.specimen-tile').count(), 12);
   assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => new Set(images.map((image) => image.getAttribute('src'))).size), 12);
-  assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => images.every((image) => image.getAttribute('srcset')?.includes('800w') && image.getAttribute('srcset')?.includes('1600w') && image.getAttribute('loading') === 'lazy' && image.style.backgroundImage.includes('data:image/webp;base64'))), true);
+  assert.equal(await page.locator('.specimen-tile img').evaluateAll((images) => images.every((image,index) => image.getAttribute('srcset')?.includes('800w') && image.getAttribute('srcset')?.includes('1600w') && image.getAttribute('loading') === (index<2?'eager':'lazy') && image.style.backgroundImage.includes('data:image/webp;base64'))), true);
   await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
   await page.waitForFunction(() => window.__DESCENT_ANIM__.getState().progress > .95, null, { timeout: 10000 });
   assert.ok(await page.evaluate(() => window.__DESCENT_SCENE__.getState().target > .9));
@@ -120,8 +121,10 @@ try {
   assert.equal(await page.locator('#page-status').textContent(), 'Page 1 of 444');
   await page.locator('#page-next').click();
   assert.equal(await page.locator('#page-status').textContent(), 'Page 2 of 444');
+  assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'), 'noindex,follow');
   await page.locator('#page-prev').click();
   assert.equal(await page.locator('#page-status').textContent(), 'Page 1 of 444');
+  assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'), 'index,follow');
   await page.locator('#sound-toggle').click();
   assert.equal(await page.locator('#sound-toggle').getAttribute('aria-pressed'), 'true');
   await page.locator('#sound-toggle').click();
@@ -140,7 +143,7 @@ try {
   await page.evaluate(() => window.__DESCENT_SCENE__.dispose());
 
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 });
-  attach(mobile); await go(mobile, '/'); await ready(mobile, 'home'); await animationsReady(mobile); await skipIntro(mobile); assert.equal(await mobile.evaluate(() => window.__DESCENT_ANIM__.getState().mobile), true); assert.equal(await mobile.locator('#cursor-ring').evaluate((element) => getComputedStyle(element).display), 'none');
+  attach(mobile); await go(mobile, '/?scene=1'); await ready(mobile, 'home'); await animationsReady(mobile); await skipIntro(mobile); assert.equal(await mobile.evaluate(() => window.__DESCENT_ANIM__.getState().mobile), true); assert.equal(await mobile.locator('#cursor-ring').evaluate((element) => getComputedStyle(element).display), 'none');
   assert.equal(await mobile.evaluate(() => document.body.scrollWidth <= innerWidth), true);
   await mobile.locator('.menu-toggle').click();
   assert.equal(await mobile.locator('#mobile-nav').isVisible(), true);
@@ -153,7 +156,7 @@ try {
   await mobile.evaluate(() => window.__DESCENT_SCENE__?.dispose());
 
   const reduced = await browser.newPage({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce', deviceScaleFactor: 1 });
-  attach(reduced); await go(reduced, '/'); await ready(reduced, 'home'); await animationsReady(reduced); await sceneReady(reduced); assert.equal(await reduced.evaluate(() => window.__DESCENT_ANIM__.getState().reduced), true); assert.equal(await reduced.locator('.descent-intro').count(), 0); assert.equal(await reduced.evaluate(() => document.documentElement.classList.contains('lenis')), false);
+  attach(reduced); await go(reduced, '/?scene=1'); await ready(reduced, 'home'); await animationsReady(reduced); await sceneReady(reduced); assert.equal(await reduced.evaluate(() => window.__DESCENT_ANIM__.getState().reduced), true); assert.equal(await reduced.locator('.descent-intro').count(), 0); assert.equal(await reduced.evaluate(() => document.documentElement.classList.contains('lenis')), false);
   assert.equal(await reduced.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches), true);
   assert.equal(await reduced.evaluate(() => getComputedStyle(document.querySelector('.page')).animationName), 'none');
   assert.equal(await reduced.evaluate(() => window.__DESCENT_SCENE__.getState().reduced), true);

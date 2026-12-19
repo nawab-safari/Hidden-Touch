@@ -32,7 +32,7 @@ export function initUIAnimations({ reduced = false, mobile = false, getLenis, ge
     current.textContent = next;
     if (total) total.textContent = String(count).padStart(3, '0');
     if (reduced || mobile) return;
-    split = SplitText.create(current, { type: 'chars', mask: 'chars', aria: 'auto' });
+    split = SplitText.create(current, { type: 'chars', mask: 'chars', aria: 'none' });
     roll = gsap.fromTo(split.chars, { yPercent: direction * 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: .34, stagger: .04, ease: 'power2.out', clearProps: 'transform,opacity', onComplete: () => { split?.revert(); split = null; } });
   }
 

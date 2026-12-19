@@ -41,7 +41,7 @@ All sets include 1K and 2K albedo, OpenGL normal, roughness and AO maps. KTX2 fi
 
 - Three.js 0.187 and its Basis Universal transcoder are used for KTX2 loading. Three.js is MIT; the Basis Universal transcoder is Apache-2.0. The bundled transcoder README is in `public/assets/tex/basis/README.md`.
 - Sharp 0.35.6 (Apache-2.0) performs resizing, grading, LQIP generation and tiling previews.
-- Bebas Neue, Space Grotesk and JetBrains Mono are self-hosted through Fontsource under the SIL Open Font License 1.1.
+- Bebas Neue, Space Grotesk and JetBrains Mono are self-hosted through Fontsource under the SIL Open Font License 1.1. Published Latin WOFF2 copies and the individual OFL license files are in `public/assets/fonts/` and `public/assets/licenses/`.
 - The original inline SVG brand mark and interface icons are project work; no third-party logo is used.
 
 ## Legacy assets and archive

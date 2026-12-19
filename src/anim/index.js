@@ -5,6 +5,7 @@ import { initSpecimensAnimation } from './specimens.js';
 import { initTransitions } from './transitions.js';
 import { initUIAnimations } from './ui.js';
 import { killTextEffects } from './text.js';
+import { reducedEffects } from '../preferences.js';
 
 export { revealChars, revealWords, revealLines, scrambleIn, glitchText } from './text.js';
 
@@ -96,7 +97,7 @@ export function initAnimations(options = {}) {
   window.addEventListener('scroll', nativeScroll, { passive: true, signal: controller.signal });
 
   media.add({ all: '(min-width: 0px)', mobile: '(max-width: 768px)', reduced: '(prefers-reduced-motion: reduce)' }, (context) => {
-    reduced = Boolean(context.conditions.reduced);
+    reduced = reducedEffects();
     mobile = Boolean(context.conditions.mobile);
     cleanupRoute();
     ui?.kill(); transitions?.kill(); destroyScroll();

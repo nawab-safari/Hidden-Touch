@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /archive/page/
+Disallow: /archive/*/page/
+Sitemap: https://the-descent.example.invalid/sitemap.xml

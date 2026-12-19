@@ -1,0 +1,47 @@
+name: Optional Netlify deployment
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Deployment target
+        required: true
+        type: choice
+        options: [staging, production]
+      site_url:
+        description: Absolute public origin (no trailing slash)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+      BASIC_AUTH_USER: ${{ secrets.BASIC_AUTH_USER }}
+      BASIC_AUTH_PASSWORD: ${{ secrets.BASIC_AUTH_PASSWORD }}
+      VITE_SITE_URL: ${{ inputs.site_url }}
+      VITE_NO_INDEX: ${{ inputs.environment == 'staging' && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.22.3'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Prepare staging noindex header
+        run: node scripts/prepare-deploy.mjs
+      - name: Deploy (requires repository secrets)
+        if: env.NETLIFY_AUTH_TOKEN != '' && env.NETLIFY_SITE_ID != ''
+        run: |
+          if [ "${{ inputs.environment }}" = "production" ]; then
+            npx --yes netlify-cli@23.12.2 deploy --dir=dist --prod
+          else
+            npx --yes netlify-cli@23.12.2 deploy --dir=dist --alias=staging
+          fi
+      - name: Credentials unavailable
+        if: env.NETLIFY_AUTH_TOKEN == '' || env.NETLIFY_SITE_ID == ''
+        run: echo 'No deployment performed. NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID are required.'
