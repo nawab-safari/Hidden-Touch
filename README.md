@@ -23,7 +23,7 @@ Vite binds to `0.0.0.0`. Use `npm run build` for production, `npm run preview` t
 - `/quiz` — five-question, client-side training quiz with explanations and reset.
 - `/credits` — artwork, texture, and font credits.
 
-Routes use the History API. Netlify’s `public/_redirects` and `netlify.toml` serve known SPA routes as 200 and unlisted paths as 404 via the build-generated `dist/404.html`; Vite’s local preview uses an SPA fallback. Unknown client-side routes are also marked `noindex,nofollow`.
+Routes use the History API. The production build prerenders known routes as static HTML, and Netlify’s `public/_redirects` and `netlify.toml` serve those documents as 200 while unlisted paths return the build-generated `dist/404.html`. The Vite preview applies equivalent clean-URL rewrites. Unknown client-side routes are also marked `noindex,nofollow`.
 
 ## Scene structure
 
@@ -73,4 +73,4 @@ The importer does not visit destinations. The site never marks supplied links ve
 
 ## Release configuration
 
-Set `VITE_SITE_URL` to your real HTTPS origin before public deployment; the default is a reserved `.invalid` placeholder. Set `VITE_NO_INDEX=true` for a staging preview. `npm run build` generates canonical/OG metadata, sitemap/robots and a 404 document. Optional manual Netlify deployment is configured in `.github/workflows/deploy.yml`; it requires GitHub environment secrets and does not run automatically. See [quality and release checks](docs/QUALITY.md).
+Set `VITE_SITE_URL` to your real HTTPS origin before public deployment; the default is a reserved `.invalid` placeholder. Set `VITE_NO_INDEX=true` for a staging preview. `npm run build` generates prerendered route HTML, canonical/Open Graph/Twitter metadata, JSON-LD, `robots.txt`, `sitemap.xml`, and a 404 document. See [search engine readiness](docs/SEO.md) for Search Console setup and [quality and release checks](docs/QUALITY.md) for validation. Optional manual Netlify deployment is configured in `.github/workflows/deploy.yml`; it requires GitHub environment secrets and does not run automatically.

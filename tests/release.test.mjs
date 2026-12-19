@@ -5,14 +5,17 @@ import { readFile } from 'node:fs/promises';
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
 const redirects = async () => (await read('public/_redirects')).trim().split('\n').map((line) => line.split(/\s+/));
 
-test('Netlify rules expose known routes and preserve a real 404 fallback', async () => {
+test('Netlify rules expose prerendered routes and preserve a real 404 fallback', async () => {
   const rules = await redirects();
-  for (const route of ['/briefing','/specimens','/archive','/archive/categorized','/archive/uncategorized','/safety','/credits','/quiz']) assert.deepEqual(rules.find(([from]) => from === route), [route,'/index.html','200']);
+  for (const route of ['/briefing','/specimens','/archive','/archive/categorized','/archive/uncategorized','/safety','/credits','/quiz']) assert.deepEqual(rules.find(([from]) => from === route), [route,`${route}/index.html`,'200']);
   for (let index = 1; index <= 12; index++) {
     const id = String(index).padStart(3,'0');
-    assert.deepEqual(rules.find(([from]) => from === `/specimens/${id}`), [`/specimens/${id}`,'/index.html','200']);
+    assert.deepEqual(rules.find(([from]) => from === `/specimens/${id}`), [`/specimens/${id}`,`/specimens/${id}/index.html`,'200']);
     assert.deepEqual(rules.find(([from]) => from === `/specimens/${index}`), [`/specimens/${index}`,`/specimens/${id}`,'301']);
   }
+  assert.deepEqual(rules.find(([from]) => from === '/archive/page/:page'), ['/archive/page/:page','/archive/page/index.html','200']);
+  assert.deepEqual(rules.find(([from]) => from === '/archive/categorized/page/:page'), ['/archive/categorized/page/:page','/archive/categorized/page/index.html','200']);
+  assert.deepEqual(rules.find(([from]) => from === '/archive/uncategorized/page/:page'), ['/archive/uncategorized/page/:page','/archive/uncategorized/page/index.html','200']);
   assert.deepEqual(rules.at(-1), ['/*','/404.html','404']);
   assert.equal(rules.some(([from]) => from === '/specimens/*' || from === '/archive/*'), false);
   const config = await read('netlify.toml');
@@ -38,5 +41,16 @@ test('published credits match the source and sitemap excludes unknown routes', a
   const sitemap = await read('public/sitemap.xml');
   assert.match(sitemap,/\/specimens\/012<\/loc>/);
   assert.match(sitemap,/\/quiz<\/loc>/);
-  assert.doesNotMatch(sitemap,/\/missing|\/specimens\/013/);
+  assert.doesNotMatch(sitemap,/\/missing|\/specimens\/013|\/archive\/page/);
+  const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+  assert.equal(locations.length,21);
+  assert.equal(new Set(locations).size,locations.length);
+  assert.ok(locations.every((location) => location.startsWith('https://the-descent.example.invalid/')));
+  assert.match(sitemap,/xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1"/);
+  assert.equal([...sitemap.matchAll(/<image:image>/g)].length,13);
+  const robots = await read('public/robots.txt');
+  assert.match(robots,/User-agent: \*/);
+  assert.match(robots,/Allow: \//);
+  assert.match(robots,/Sitemap: https:\/\/the-descent\.example\.invalid\/sitemap\.xml/);
+  assert.doesNotMatch(robots,/Disallow: \/archive/);
 });

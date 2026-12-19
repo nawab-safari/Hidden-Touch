@@ -16,6 +16,7 @@
     "assets:check": "node scripts/process-imagery.mjs --check && node scripts/process-textures.mjs --check",
     "lint": "eslint .",
     "seo": "node scripts/seo.mjs",
+    "seo:check": "node scripts/seo.mjs --check",
     "scan": "node scripts/scan-fictional.mjs",
     "audit": "node scripts/audit.mjs",
     "audit:lighthouse": "node scripts/audit.mjs --only=lighthouse",

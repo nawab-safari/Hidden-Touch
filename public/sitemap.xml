@@ -1,20 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://the-descent.example.invalid/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://the-descent.example.invalid/</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/env/hero-tunnel.webp</image:loc><image:title>THE DESCENT tunnel</image:title><image:caption>A dark fictional tunnel lit by red and teal light</image:caption></image:image></url>
   <url><loc>https://the-descent.example.invalid/briefing</loc></url>
   <url><loc>https://the-descent.example.invalid/specimens</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/001</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/002</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/003</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/004</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/005</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/006</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/007</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/008</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/009</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/010</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/011</loc></url>
-  <url><loc>https://the-descent.example.invalid/specimens/012</loc></url>
+  <url><loc>https://the-descent.example.invalid/specimens/001</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-001-phishing-clone_s1234.webp</image:loc><image:title>Mirror Gate</image:title><image:caption>A cracked monitor with abstract glitch bands and a rusted fishing hook in a red-lit server room</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/002</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-002-scam-marketplace_s2345.webp</image:loc><image:title>Signal Ledger</image:title><image:caption>An empty warehouse counter and a wooden crate beneath a red-glowing abstract monitor</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/003</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-003-malware-host_s3456.webp</image:loc><image:title>Blackglass Relay</image:title><image:caption>A dark server rack overgrown with crystalline spikes and a red-lit monitor of abstract noise</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/004</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-004-seized-site_s4567.webp</image:loc><image:title>Quiet Warrant</image:title><image:caption>A chained black monitor with an abstract amber hazard pattern in an evidence room</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/005</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-005-credential-harvester_s5678.webp</image:loc><image:title>Hollow Vault</image:title><image:caption>A brass key dissolving into red particles above an abstract dark console</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/006</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-006-fake-escrow_s6789.webp</image:loc><image:title>Night Escrow</image:title><image:caption>A cracked steel vault door and an amber padlock-shaped glow in a concrete bunker</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/007</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-007-counterfeit-storefront_s7890.webp</image:loc><image:title>Harbor Mirror</image:title><image:caption>Rows of identical dark monitors with abstract amber glitches reflected on a wet floor</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/008</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-008-fake-support-page_s8901.webp</image:loc><image:title>Paper Lantern</image:title><image:caption>An old telephone headset and an abstract amber chat silhouette on a dark office desk</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/009</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-009-typosquat-clone_s9012.webp</image:loc><image:title>Static Beacon</image:title><image:caption>Two dark monitors side by side, one cracked and glowing red, reflected in a wet floor</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/010</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-010-ransom-page_s1012.webp</image:loc><image:title>Witness Seal</image:title><image:caption>A red-glowing monitor inside a chain-link cage with an abstract ring and no numbers</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/011</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-011-verified-control-official-portal_s1123.webp</image:loc><image:title>Clearwater Control</image:title><image:caption>A clean dark monitor with an abstract green padlock in a calm forensic lab</image:caption></image:image></url>
+  <url><loc>https://the-descent.example.invalid/specimens/012</loc>
+    <image:image><image:loc>https://the-descent.example.invalid/assets/img/specimens/spec-012-verified-control-secure-login_s1223.webp</image:loc><image:title>Open Ledger Control</image:title><image:caption>A sleek black glass console with an abstract green shield and a steady light ring</image:caption></image:image></url>
   <url><loc>https://the-descent.example.invalid/archive</loc></url>
   <url><loc>https://the-descent.example.invalid/archive/categorized</loc></url>
   <url><loc>https://the-descent.example.invalid/archive/uncategorized</loc></url>
