@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 const read = (file) => readFile(new URL(`../${file}`, import.meta.url), 'utf8');
+const productionOrigin = 'https://hidden-touch.vercel.app';
 const redirects = async () => (await read('public/_redirects')).trim().split('\n').map((line) => line.split(/\s+/));
 
 test('Netlify rules expose prerendered routes and preserve a real 404 fallback', async () => {
@@ -33,6 +34,8 @@ test('HTML preloads self-hosted fonts and exposes absolute-build social metadata
   assert.match(html,/property="og:image:height" content="630"/);
   assert.match(html,/name="twitter:card" content="summary_large_image"/);
   assert.match(html,/name="twitter:image" content="\/og-image\.jpg"/);
+  assert.ok(html.includes(`<link rel="canonical" href="${productionOrigin}/" />`));
+  assert.ok(html.includes(`<meta property="og:url" content="${productionOrigin}/" />`));
   assert.match(html,/rel="preload" as="image" fetchpriority="high"/);
 });
 
@@ -45,12 +48,14 @@ test('published credits match the source and sitemap excludes unknown routes', a
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   assert.equal(locations.length,21);
   assert.equal(new Set(locations).size,locations.length);
-  assert.ok(locations.every((location) => location.startsWith('https://the-descent.example.invalid/')));
+  assert.ok(locations.every((location) => location.startsWith(`${productionOrigin}/`)));
+  assert.ok(!sitemap.includes('the-descent.example.invalid'));
   assert.match(sitemap,/xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1"/);
   assert.equal([...sitemap.matchAll(/<image:image>/g)].length,13);
   const robots = await read('public/robots.txt');
   assert.match(robots,/User-agent: \*/);
   assert.match(robots,/Allow: \//);
-  assert.match(robots,/Sitemap: https:\/\/the-descent\.example\.invalid\/sitemap\.xml/);
+  assert.ok(robots.includes(`Sitemap: ${productionOrigin}/sitemap.xml`));
+  assert.ok(!robots.includes('the-descent.example.invalid'));
   assert.doesNotMatch(robots,/Disallow: \/archive/);
 });

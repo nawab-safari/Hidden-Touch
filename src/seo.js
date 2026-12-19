@@ -3,6 +3,7 @@ import { canonicalPath } from './routes.js';
 export const SITE_NAME = 'THE DESCENT';
 export const DEFAULT_TITLE = 'THE DESCENT — Know what lurks below.';
 export const DEFAULT_DESCRIPTION = 'A cinematic, fictional cybersecurity awareness field guide. Recognize warning signs and explore twelve training specimens.';
+export const PRODUCTION_ORIGIN = 'https://hidden-touch.vercel.app';
 export const PLACEHOLDER_ORIGIN = 'https://the-descent.example.invalid';
 
 const descriptions = {
