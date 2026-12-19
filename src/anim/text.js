@@ -30,7 +30,7 @@ function reveal(element, kind, options = {}) {
   const instance = split(target, kind, options);
   const items = instance?.[kind] || [];
   if (!items.length) { timeline.to(target, { opacity: 1, duration: .3 }); return track(timeline); }
-  const from = options.mobile ? { opacity: .65 } : { yPercent: options.yPercent ?? 110, opacity: 0 };
+  const from = options.mobile ? { opacity: .65 } : { yPercent: options.yPercent ?? 110, opacity: .75 };
   const to = options.mobile ? { opacity: 1, duration: .3, stagger: options.stagger ?? (kind === 'chars' ? .04 : .08), clearProps: 'opacity' } : { yPercent: 0, opacity: 1, duration: options.duration ?? .7, stagger: options.stagger ?? (kind === 'chars' ? .04 : .08), clearProps: 'transform,opacity,filter' };
   if (options.blur && !options.mobile) { from.filter = `blur(${options.blur}px)`; to.filter = 'blur(0px)'; }
   timeline.fromTo(items, from, to, 0);
@@ -64,10 +64,8 @@ export function glitchText(element, options = {}) {
   if (!target || options.reduced || options.mobile) return timeline;
   glitchTargets.add(target);
   const color = options.color || 'rgba(255,46,77,.75)';
-  timeline.to(target, { opacity: .24, x: 2, textShadow: `2px 0 ${color}, -2px 0 rgba(76,215,255,.65)`, duration: .035, ease: 'steps(1)' })
-    .to(target, { opacity: 1, x: -1, duration: .045, ease: 'steps(1)' })
-    .to(target, { opacity: .55, x: 1, duration: .035, ease: 'steps(1)' })
-    .to(target, { opacity: 1, x: 0, textShadow: '0 0 0 transparent', duration: .12, ease: 'power2.out', clearProps: 'x,textShadow' });
+  timeline.to(target, { opacity: .75, x: 1, textShadow: `1px 0 ${color}, -1px 0 rgba(76,215,255,.4)`, duration: .3 })
+    .to(target, { opacity: 1, x: 0, textShadow: '0 0 0 transparent', duration: .35, ease: 'power2.out', clearProps: 'x,textShadow' });
   return track(timeline);
 }
 

@@ -43,7 +43,7 @@ export class CameraRig {
     this.focusIndex = null;
     this.pointer = new THREE.Vector2();
     this.pointerTarget = new THREE.Vector2();
-    this.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('reduce-effects');
     this.position = new THREE.Vector3();
     this.look = new THREE.Vector3();
     this.lateral = new THREE.Vector3();
@@ -91,6 +91,7 @@ export class CameraRig {
 
   update(delta, time) {
     const damping = this.reduced ? .035 : .08;
+    const moving=Math.abs(this.target-this.current)>.0001;
     this.current += (this.target - this.current) * (1 - Math.pow(1 - damping, delta * 60));
     const p = this.getPathProgress();
     const cameraP = this.focusIndex !== null ? Math.max(0, p - .042) : Math.max(0, p - .008);
@@ -121,6 +122,7 @@ export class CameraRig {
     }
     this.camera.lookAt(this.look);
     this.updateViewport();
+    return moving;
   }
 
   dispose() { window.removeEventListener('pointermove', this.onPointer); document.documentElement.removeEventListener('pointerleave', this.resetPointer); window.removeEventListener('resize', this.onViewportChange); window.removeEventListener('scroll', this.onViewportChange); this.viewportObserver?.disconnect(); }

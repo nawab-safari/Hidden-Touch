@@ -1,0 +1,184 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/briefing"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/001"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/002"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/003"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/004"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/005"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/006"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/007"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/008"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/009"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/010"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/011"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/012"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/specimens/01"
+  to = "/specimens/001"
+  status = 301
+[[redirects]]
+  from = "/specimens/1"
+  to = "/specimens/001"
+  status = 301
+[[redirects]]
+  from = "/specimens/02"
+  to = "/specimens/002"
+  status = 301
+[[redirects]]
+  from = "/specimens/2"
+  to = "/specimens/002"
+  status = 301
+[[redirects]]
+  from = "/specimens/03"
+  to = "/specimens/003"
+  status = 301
+[[redirects]]
+  from = "/specimens/3"
+  to = "/specimens/003"
+  status = 301
+[[redirects]]
+  from = "/specimens/04"
+  to = "/specimens/004"
+  status = 301
+[[redirects]]
+  from = "/specimens/4"
+  to = "/specimens/004"
+  status = 301
+[[redirects]]
+  from = "/specimens/05"
+  to = "/specimens/005"
+  status = 301
+[[redirects]]
+  from = "/specimens/5"
+  to = "/specimens/005"
+  status = 301
+[[redirects]]
+  from = "/specimens/06"
+  to = "/specimens/006"
+  status = 301
+[[redirects]]
+  from = "/specimens/6"
+  to = "/specimens/006"
+  status = 301
+[[redirects]]
+  from = "/specimens/07"
+  to = "/specimens/007"
+  status = 301
+[[redirects]]
+  from = "/specimens/7"
+  to = "/specimens/007"
+  status = 301
+[[redirects]]
+  from = "/specimens/08"
+  to = "/specimens/008"
+  status = 301
+[[redirects]]
+  from = "/specimens/8"
+  to = "/specimens/008"
+  status = 301
+[[redirects]]
+  from = "/specimens/09"
+  to = "/specimens/009"
+  status = 301
+[[redirects]]
+  from = "/specimens/9"
+  to = "/specimens/009"
+  status = 301
+[[redirects]]
+  from = "/specimens/10"
+  to = "/specimens/010"
+  status = 301
+[[redirects]]
+  from = "/specimens/11"
+  to = "/specimens/011"
+  status = 301
+[[redirects]]
+  from = "/specimens/12"
+  to = "/specimens/012"
+  status = 301
+[[redirects]]
+  from = "/archive"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/archive/categorized"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/archive/uncategorized"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/archive/page/:page"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/archive/categorized/page/:page"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/archive/uncategorized/page/:page"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/safety"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/credits"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/quiz"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

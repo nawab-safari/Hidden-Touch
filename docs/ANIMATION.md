@@ -1,6 +1,6 @@
 # THE DESCENT — animation layer
 
-Prompt 4 adds choreography only. The routed layout, specimen data, archive, and Three.js scene remain in place. The animation entry point is loaded separately from the router so a failed animation import cannot prevent content from rendering.
+The animation layer adds choreography to the routed layout, specimen data, archive, and Three.js scene. Its entry point is loaded separately from the router so a failed animation import cannot prevent content from rendering.
 
 ## Versions and entry points
 
@@ -28,11 +28,11 @@ Prompt 4 adds choreography only. The routed layout, specimen data, archive, and 
 
 ## Scene synchronization
 
-The animation layer calls only public scene methods: `setProgress`, `setSpecimenState`, `triggerGlitch`, `setParticleSpeed`, `setBloomStrength`, `setFogDensity`, and `setDepthOfField`. The latter three are small adapters added to `src/scene/api.js`; the scene, camera rig, world, and layout were not rewritten.
+The animation layer calls only public scene methods: `setProgress`, `setSpecimenState`, `triggerGlitch`, `setParticleSpeed`, `setBloomStrength`, `setFogDensity`, and `setDepthOfField`. These public controls are implemented in `src/scene/api.js`.
 
 - `dwell` has a nearly flat middle and is aligned to the scene’s chamber-center dwell.
 - Lenis velocity maps to particle speed and bloom; depth-of-field also shifts subtly at chamber edges. Fog rises between chambers and falls inside them.
-- Chamber crossings emit a `350ms` `triggerGlitch(.6, 350)`, an RGB overlay, and `2px` active-card jitter on desktop.
+- Chamber crossings emit a `350ms` `triggerGlitch(.6, 350)`, an RGB overlay, and `2px` active-card jitter on desktop; crossings are throttled to at most once per 700ms, and do not run on mobile or reduced motion.
 - DOM and scene use the same `specimen:enter` / `specimen:leave` event names and `{ index, id, source }` shape. DOM events use `source: 'dom'`; scene events retain `source: 'chamber'` or `'hover'`.
 - HARMFUL cards have a rare red border/text-shadow flicker; SUSPICIOUS cards breathe amber; VERIFIED-SAFE cards remain steady green without flicker.
 
@@ -73,4 +73,4 @@ npm run build
 npm run test:browser
 ```
 
-The browser smoke script expects Vite on `http://127.0.0.1:5173` (override with `BASE_URL`). It covers routes, intro/debug, scroll sync, the 12 specimens, archive filters/pagination, modal locks/focus, 3D toggle, sound, mobile, and reduced motion. The animation unit tests cover dwell mapping, chamber indexing, velocity/fog mapping, and mobile distance budgets.
+The browser smoke script starts Vite when necessary; it defaults to `http://127.0.0.1:5173` (override with `BASE_URL`). It covers routes, intro/debug, scroll sync, the 12 specimens, archive filters/pagination, modal locks/focus, 3D toggle, sound, mobile, and reduced motion. The animation unit tests cover dwell mapping, chamber indexing, velocity/fog mapping, and mobile distance budgets.

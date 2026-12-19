@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Vite binds to `0.0.0.0`. Use `npm run build` for production, `npm run preview` to preview it, `npm test` for unit tests, and `npm run test:browser` with the dev server running for browser checks.
+Vite binds to `0.0.0.0`. Use `npm run build` for production, `npm run preview` to preview it, `npm test` for unit tests, and `npm run test:browser` for browser checks (it starts Vite if needed). See [quality and release checks](docs/QUALITY.md) for Playwright, Lighthouse, budgets, profiling, and deployment.
 
 ## Pages
 
@@ -20,9 +20,10 @@ Vite binds to `0.0.0.0`. Use `npm run build` for production, `npm run preview` t
 - `/archive` — paginated supplied links (12 per page), category/source/risk/text filters, and an external-link warning.
 - `/archive/categorized` and `/archive/uncategorized` — source-specific archive entry points.
 - `/safety` — interactive checklist and educational disclaimer.
+- `/quiz` — five-question, client-side training quiz with explanations and reset.
 - `/credits` — artwork, texture, and font credits.
 
-Routes use the History API and Vite’s SPA fallback. For static hosting, rewrite unknown paths to `index.html` (a Netlify-style `_redirects` file is included).
+Routes use the History API. Netlify’s `public/_redirects` and `netlify.toml` serve known SPA routes as 200 and unlisted paths as 404 via the build-generated `dist/404.html`; Vite’s local preview uses an SPA fallback. Unknown client-side routes are also marked `noindex,nofollow`.
 
 ## Scene structure
 
@@ -51,7 +52,7 @@ scene.onSpecimenClick((index) => console.log(index));
 scene.dispose();
 ```
 
-`specimen:enter` and `specimen:leave` bubble from the canvas with `detail.index`; `detail.source` is `chamber` for camera progression or `hover` for pointer transitions. `-1` means no hovered specimen. `setParticleDensity(0..1)`, `setParticleSpeed(0..2)`, and `setViewportTarget(element|null)` are additional controls. The viewport helper shifts the fixed canvas camera to a DOM panel without moving the canvas. `getState()` reports progress, target, active/hovered index, quality, reduced-motion state, and per-specimen states/texture readiness. The API is independent of GSAP: no scroll timeline is added in this prompt. The site uses a small native scroll driver on the overview/specimen index and calls `focusSpecimen` on dedicated specimen pages.
+`specimen:enter` and `specimen:leave` bubble from the canvas with `detail.index`; `detail.source` is `chamber` for camera progression or `hover` for pointer transitions. `-1` means no hovered specimen. `setParticleDensity(0..1)`, `setParticleSpeed(0..2)`, and `setViewportTarget(element|null)` are additional controls. The viewport helper shifts the fixed canvas camera to a DOM panel without moving the canvas. `getState()` reports progress, target, active/hovered index, quality, reduced-motion state, per-specimen states/texture readiness, render statistics, and synchronized renderer/composer pixel ratios. The API is independent of GSAP; `src/anim/descent.js` maps the scroll timeline to the public API and the router focuses dedicated specimen pages. Native scrolling remains available without the animation module. The overview defers Three.js until user interaction; specimens start it automatically. `?scene=1` forces scene initialization and enables the dev harness; `?static=1` selects the static fallback. Software WebGL starts in low quality; the scene also adapts if sustained frames are slow. Press `P` for dev renderer statistics and `D` for the animation panel.
 
 ## Data and assets
 
@@ -60,7 +61,7 @@ scene.dispose();
 - `assets/manifest.json` (also served at `/assets/manifest.json`) records prompts, negative prompts, tool/model disclosure, seeds, dates, licenses, variants, dimensions, file sizes and PBR provenance. Selected PNG masters are tracked in `assets/source/imagery/` for reproducibility.
 - `npm run assets` regenerates responsive WebP/AVIF imagery, four deterministic Sharp grade variations, LQIPs, synchronized specimen data, 1K/2K KTX2 maps and 3×3 tiling previews. `npm run assets:check` validates outputs. The live tunnel uses 1K KTX2 concrete/rusted-metal with WebP fallback; `?texture=2k` selects the 2K maps.
 - `public/archive-data.json` is the sanitized merge of both supplied attachments. It preserves source order and categorized repeats, skips cross-source repeats, and withholds explicit or potential child-exploitation references.
-- `assets/CREDITS.md` and `/assets/CREDITS.md` document AI tool limitations, Poly Haven/ambientCG CC0 PBR maps, Basis/Three.js and fonts.
+- `assets/CREDITS.md` and `/assets/CREDITS.md` document AI tool limitations, Poly Haven/ambientCG CC0 PBR maps, Basis/Three.js and fonts. Latin WOFF2 fonts and their OFL licenses are published in `public/assets/fonts/` and `public/assets/licenses/`.
 
 To regenerate the archive from local copies of the attachments:
 
@@ -69,3 +70,7 @@ npm run import:links -- '/path/to/deeplinks categorized.txt' '/path/to/deeplinks
 ```
 
 The importer does not visit destinations. The site never marks supplied links verified safe; external navigation requires confirmation.
+
+## Release configuration
+
+Set `VITE_SITE_URL` to your real HTTPS origin before public deployment; the default is a reserved `.invalid` placeholder. Set `VITE_NO_INDEX=true` for a staging preview. `npm run build` generates canonical/OG metadata, sitemap/robots and a 404 document. Optional manual Netlify deployment is configured in `.github/workflows/deploy.yml`; it requires GitHub environment secrets and does not run automatically. See [quality and release checks](docs/QUALITY.md).

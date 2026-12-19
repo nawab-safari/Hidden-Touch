@@ -26,7 +26,9 @@ const atmosphereShader = {
 
 export class PostFX {
   constructor(renderer, scene, camera) {
+    this.renderer=renderer;
     this.composer = new EffectComposer(renderer);
+    this.pixelRatio=renderer.getPixelRatio();
     this.renderPass = new RenderPass(scene, camera);
     this.bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .4, .5, .82);
     this.atmosphere = new ShaderPass(atmosphereShader);
@@ -42,9 +44,10 @@ export class PostFX {
     this.depthOfField = 0;
   }
 
-  setSize(width, height) { this.composer.setSize(width, height); }
-  setQuality(quality) { this.bloom.enabled = quality !== 'low'; this.bloom.strength = quality === 'medium' ? .28 : .4; this.bloomStrength = this.bloom.strength; this.atmosphere.uniforms.uGrain.value = quality === 'low' ? .025 : .045; }
-  setBloomStrength(value) { this.bloomStrength = THREE.MathUtils.clamp(Number.isFinite(value) ? value : .4, 0, 1); this.bloom.strength = this.bloomStrength; }
+  setSize(width, height) { if(this.width===width&&this.height===height)return;this.width=width;this.height=height;this.composer.setSize(width,height); }
+  setPixelRatio(ratio) { if(this.pixelRatio===ratio)return;this.pixelRatio=ratio;this.composer.setPixelRatio(ratio); }
+  setQuality(quality) { this.setPixelRatio(this.renderer.getPixelRatio()); this.bloom.enabled = quality !== 'low'; this.bloom.strength = quality === 'low' ? 0 : quality === 'medium' ? .28 : .4; this.bloomStrength = this.bloom.strength; this.atmosphere.uniforms.uGrain.value = quality === 'low' ? .025 : .045; }
+  setBloomStrength(value) { this.bloomStrength = this.bloom.enabled ? THREE.MathUtils.clamp(Number.isFinite(value) ? value : .4, 0, 1) : 0; this.bloom.strength = this.bloomStrength; }
   setDepthOfField(value) { this.depthOfField = THREE.MathUtils.clamp(Number.isFinite(value) ? value : 0, 0, 1); this.atmosphere.uniforms.uDof.value = this.depthOfField; }
   setReducedMotion(value) { this.reduced = value; if (value) { this.glitch = 0; this.atmosphere.uniforms.uGlitch.value = 0; this.setDepthOfField(0); } }
   triggerGlitch(intensity, durationMs) { if (this.reduced) return; this.glitch = Math.max(0, Math.min(1, intensity)); this.glitchEnd = performance.now() + Math.max(0, durationMs); }

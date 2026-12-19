@@ -5,3 +5,11 @@ coverage/
 .DS_Store
 *.local
 artifacts/
+.lighthouseci/
+playwright-report/
+test-results/
+
+.env
+.env.*
+!.env.example
+.netlify/

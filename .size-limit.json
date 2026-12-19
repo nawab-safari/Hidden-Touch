@@ -1,0 +1,3 @@
+[
+  { "name": "All production JavaScript (gzip)", "path": "dist/assets/*.js", "gzip": true, "limit": "350 kB" }
+]

@@ -20,7 +20,7 @@ export function registerAnimations() {
   CustomEase.create('descend', 'M0,0 C0.12,0 0.18,0.08 0.35,0.3 0.62,0.72 0.78,0.95 1,1');
   CustomEase.create('dwell', 'M0,0 C0.16,0 0.32,0.5 0.5,0.5 0.68,0.5 0.84,1 1,1');
   gsap.defaults({ ease: 'descend', duration: .6, overwrite: 'auto' });
-  ScrollTrigger.defaults({ markers: isDev, invalidateOnRefresh: true });
+  ScrollTrigger.defaults({ markers: isDev && new URLSearchParams(location.search).has('markers'), invalidateOnRefresh: true });
   gsap.ticker.lagSmoothing(0);
   registered = true;
 }

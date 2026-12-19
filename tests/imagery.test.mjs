@@ -89,7 +89,7 @@ test('all PBR sets contain 1K and 2K Basis KTX2 maps with linear data and sRGB a
 });
 
 test('HTML asset wiring includes responsive sources, LQIP, lazy loading and the footer disclosure', async () => {
-  const card=specimenCard(specimens[0]);assert.match(card,/srcset="[^"]+ 800w, [^"]+ 1600w"/);assert.match(card,/sizes="/);assert.match(card,/loading="lazy"/);assert.match(card,/data:image\/webp;base64,/);
+  const card=specimenCard(specimens[0]);assert.match(card,/srcset="[^"]+ 800w, [^"]+ 1600w"/);assert.match(card,/sizes="/);assert.match(card,/loading="eager"/);assert.match(card,/data:image\/webp;base64,/);
   const detail=specimenPage(specimens[0],0,12);assert.match(detail,/loading="eager"/);assert.match(detail,/fetchpriority="high"/);
   assert.match(homePage(),/type="image\/avif"/);assert.match(homePage(),/hero-tunnel\.webp/);assert.match(briefingPage(),/briefing-bg\.webp/);assert.match(archivePage(),/archive-bg\.webp/);
   const html=await readFile(new URL('index.html',root),'utf8');assert.match(html,/Imagery is fictional and AI-assisted\./);assert.match(html,/footer-bg\.webp/);

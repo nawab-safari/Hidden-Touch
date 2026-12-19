@@ -2842,6 +2842,10 @@
       }
     }
   ],
+  "derivatives": {
+    "og": { "file": "/og-image.jpg", "source": "/assets/img/env/hero-tunnel.webp", "width": 1200, "height": 630, "format": "jpeg", "metadata": "stripped" },
+    "appleTouchIcon": { "file": "/apple-touch-icon.png", "source": "/favicon.svg", "width": 180, "height": 180, "format": "png", "metadata": "stripped" }
+  },
   "textures": [
     {
       "slug": "concrete-wet",
