@@ -1,18 +1,15 @@
-import { gsap, ScrollTrigger, SplitText, isDev } from './gsap-setup.js';
+import { gsap, SplitText, isDev } from './gsap-setup.js';
 
 export function initUIAnimations({ reduced = false, mobile = false, getLenis, getProgress, getCurrent, count = 12 } = {}) {
   const controller = new AbortController();
   const rail = document.querySelector('[data-gsap="progress"]');
   const current = rail?.querySelector('[data-progress-current]');
   const total = rail?.querySelector('[data-progress-total]');
-  const nav = document.querySelector('[data-gsap="nav"]');
   const cursor = document.querySelector('[data-gsap="cursor"]');
   const fine = window.matchMedia('(pointer: fine)');
   let split = null;
   let roll = null;
   let index = -1;
-  let navTrigger = null;
-  let navTween = null;
   let xTo = null;
   let yTo = null;
   let scaleTo = null;
@@ -41,12 +38,6 @@ export function initUIAnimations({ reduced = false, mobile = false, getLenis, ge
     rail.style.setProperty('--progress', `${Math.max(0, Math.min(1, progress)) * 100}%`);
   }
 
-  function showNav() { if (!nav || reduced || !nav.classList.contains('is-nav-hidden')) return; nav.classList.remove('is-nav-hidden'); navTween?.kill(); navTween = gsap.to(nav, mobile ? { opacity: 1, duration: .3, clearProps: 'opacity' } : { yPercent: 0, opacity: 1, duration: .35, ease: 'power2.out', clearProps: 'transform,opacity' }); }
-  function hideNav() { if (!nav || reduced || nav.classList.contains('is-nav-hidden') || nav.contains(document.activeElement) || document.querySelector('#mobile-nav:not([hidden])')) return; nav.classList.add('is-nav-hidden'); navTween?.kill(); navTween = gsap.to(nav, mobile ? { opacity: 0, duration: .3 } : { yPercent: -110, opacity: .2, duration: .35, ease: 'power2.out' }); }
-  if (nav && !reduced) {
-    navTrigger = ScrollTrigger.create({ id: 'nav-direction', start: 'top top', end: 'bottom bottom', onUpdate(self) { if (scrollY < 80 || self.direction < 0) showNav(); else if (self.direction > 0) hideNav(); } });
-    nav.addEventListener('focusin', showNav, { signal: controller.signal });
-  }
 
   function cursorAllowed() { return Boolean(cursor && fine.matches && !reduced && !mobile); }
   function resetCursor() { cursorVisible = false; cursor?.classList.remove('is-visible', 'is-active', 'is-heading'); document.body.classList.remove('custom-cursor-enabled'); }
@@ -100,5 +91,5 @@ export function initUIAnimations({ reduced = false, mobile = false, getLenis, ge
     debugTimer = setInterval(updateDebug, 120);
   }
 
-  return { setCurrent, setProgress, toggleMarkers, kill() { controller.abort(); navTrigger?.kill(); navTween?.kill(); roll?.kill(); split?.revert(); clearInterval(debugTimer); debug?.remove(); resetCursor(); if (cursor) gsap.killTweensOf(cursor); if (nav) { nav.classList.remove('is-nav-hidden'); gsap.set(nav, { clearProps: 'transform,opacity' }); } document.documentElement.classList.remove('anim-markers'); } };
+  return { setCurrent, setProgress, toggleMarkers, kill() { controller.abort(); roll?.kill(); split?.revert(); clearInterval(debugTimer); debug?.remove(); resetCursor(); if (cursor) gsap.killTweensOf(cursor); document.documentElement.classList.remove('anim-markers'); } };
 }
