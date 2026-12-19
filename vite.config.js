@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import { prerenderSite } from './scripts/prerender.mjs';
 import { publicRoutePaths } from './src/routes.js';
-import { normalizeSiteOrigin, PLACEHOLDER_ORIGIN } from './src/seo.js';
+import { normalizeSiteOrigin, PLACEHOLDER_ORIGIN, PRODUCTION_ORIGIN } from './src/seo.js';
 
 const routeSpecimens = JSON.parse(readFileSync(new URL('./specimens.json', import.meta.url), 'utf8'));
 const prerenderedPaths = new Set(publicRoutePaths(routeSpecimens));
@@ -35,6 +35,7 @@ export default defineConfig(({ mode }) => {
         let transformed = html
           .replace('content="index,follow"', `content="${noindex ? 'noindex,nofollow' : 'index,follow'}"`)
           .replaceAll(`${PLACEHOLDER_ORIGIN}/`, `${origin}/`)
+          .replaceAll(`${PRODUCTION_ORIGIN}/`, `${origin}/`)
           .replaceAll('content="/og-image.jpg"', `content="${origin}/og-image.jpg"`);
         const verification = (env.VITE_GOOGLE_SITE_VERIFICATION || '').trim();
         if (verification && !transformed.includes('name="google-site-verification"')) {

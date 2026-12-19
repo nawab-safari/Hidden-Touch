@@ -1,8 +1,10 @@
 import { access, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { loadEnv } from 'vite';
 import { isReservedSiteOrigin, normalizeSiteOrigin, PLACEHOLDER_ORIGIN } from '../src/seo.js';
 
-const value = process.env.VITE_SITE_URL || '';
+const env = loadEnv('production', process.cwd(), 'VITE_');
+const value = env.VITE_SITE_URL || '';
 let url;
 try {
   url = new URL(value);
@@ -10,7 +12,7 @@ try {
   throw new Error('Set VITE_SITE_URL to the real HTTPS deployment origin; reserved placeholders are not deployable.');
 }
 const origin = normalizeSiteOrigin(value);
-const noindex = process.env.VITE_NO_INDEX === 'true';
+const noindex = env.VITE_NO_INDEX === 'true';
 if (url.protocol !== 'https:' || isReservedSiteOrigin(origin)) throw new Error('Set VITE_SITE_URL to the real HTTPS deployment origin; reserved placeholders are not deployable.');
 
 const [sitemap, robots, notFound] = await Promise.all([

@@ -4,19 +4,27 @@ The public crawler files are **`robots.txt`** and **`sitemap.xml`** (not `roboti
 
 ## Required public origin
 
-Set `VITE_SITE_URL` to the site's real absolute HTTPS origin, with no path, query, fragment, credentials, or trailing slash. The repository default, `https://the-descent.example.invalid`, is only a reserved local placeholder and is intentionally rejected by the deployment check. No public origin or Search Console verification is configured in this repository.
+The production origin for this project is **`https://hidden-touch.vercel.app`**, configured in `.env.production`. It is used for canonical, Open Graph/Twitter, JSON-LD, `robots.txt`, and `sitemap.xml` URLs. The origin is absolute HTTPS and has no path, query, fragment, credentials, or trailing slash.
 
-For a local production build, use the same value for generation, building, and validation:
+The reserved `https://the-descent.example.invalid` value remains only as a fallback when no origin is configured and is intentionally rejected by deployment validation. No Search Console verification or submission is performed by this configuration change.
+
+For the standard production build and validation, run:
 
 ```bash
-export VITE_SITE_URL="https://your-public-domain.com"  # replace with the real origin
 npm run seo
 npm run seo:check
 npm run build
 node scripts/prepare-deploy.mjs
 ```
 
-`.env` and other environment files are ignored. Set the value in the hosting provider or CI environment rather than committing credentials or verification tokens.
+To build for staging or another deployment, override `VITE_SITE_URL` in the hosting provider or CI environment. For example:
+
+```bash
+VITE_SITE_URL="https://your-public-domain.com" npm run build
+VITE_SITE_URL="https://your-public-domain.com" node scripts/prepare-deploy.mjs
+```
+
+`.env` and local environment overrides are ignored. `.env.production` is intentionally committed because it contains only the public origin, not credentials or verification tokens. Keep `VITE_GOOGLE_SITE_VERIFICATION` and other secrets in the hosting provider or CI environment.
 
 ## Crawler files
 
@@ -46,8 +54,8 @@ Markup is escaped before being embedded. No review, rating, FAQ, or other unsupp
 ## Google Search Console
 
 1. Verify ownership using Google's DNS or HTML-tag method. For HTML-tag verification, set `VITE_GOOGLE_SITE_VERIFICATION` to the supplied token before building; leave it blank when using DNS verification.
-2. Deploy with the real `VITE_SITE_URL`, then confirm that `/robots.txt` and `/sitemap.xml` return 200 on that same origin.
-3. Submit `https://your-public-domain.com/sitemap.xml` in Search Console, replacing the example with the real origin.
+2. Deploy the production build, then confirm that `/robots.txt` and `/sitemap.xml` return 200 on `https://hidden-touch.vercel.app`.
+3. Submit or resubmit `https://hidden-touch.vercel.app/sitemap.xml` in Search Console.
 4. Use URL Inspection to check canonical selection, indexing status, and rendered content for the home page and important specimen routes. Request indexing for priority pages when appropriate.
 5. Monitor the Pages and Indexing reports. Search engines control crawling and indexing; these files and metadata improve discoverability but do not guarantee ranking or immediate indexing.
 
